@@ -42,3 +42,17 @@ Read this first in the next session. Launch target: Thursday Dec 10, 2026, when 
 - Hash links need the target section's elementId + scrollTargetEnabled created first.
 - Pass large code files to Framer by uploading as .txt with create_upload_url, then fetch() inside exec.
 - ui-ux-pro-max search script is broken in this skill copy (scripts is a file).
+
+## Added by Greyson 05:07 ET (required for Thursday)
+- **Announcements banner** at the very top of every page, in the layout template, driven by a CMS "Announcements" collection (text, link, start/end date, active toggle) so the family can post sales, holiday closures and Saturday hours without touching design. Dismissible, remembers dismissal per visitor.
+- **Blog / News**: CMS "Posts" collection with list page (/news) and detail template; seed it with real posts from Instagram history (sales, new arrivals, Best of Haywood wins, Good Friday closure, Small Business Saturday). Article + BreadcrumbList JSON-LD.
+- **SEO and AI visibility must be fully implemented, not planned**: per page title/description, canonical, OG images; JSON-LD on every template (Store/ClothingStore/ShoeStore entity with sameAs, Product line pages as Service/OfferCatalog, FAQPage, Article, BreadcrumbList, Organization); answer first blocks on every product line page; llms.txt live; robots allowing GPTBot, OAI-SearchBot, PerplexityBot, ClaudeBot, Google-Extended; internal linking between yard lines, brands and guides; Google Business Profile, Bing Places, Apple Business Connect checklist; tracked AI prompt set from the Blueprint with a baseline check.
+- Greyson's bar: "a grizzled web designer really overdelivered." Mature, editorial, nothing generic.
+
+## Skills: load per phase, all of them for that phase
+Greyson wants every relevant skill used. Load them by phase so each is actually applied:
+- Design and motion: impeccable (craft, critique, polish, animate, typeset, layout, overdrive), high-end-visual-design, design-taste-frontend, emil-design-eng, gpt-taste, redesign-existing-projects, animatedwebs (hero, component, site, style), ui-ux-pro-max, ui-design-review (review, polish), website-design (design-system, landing-page, review-page), frontend-design.
+- SEO, AEO, GEO: rampstack-seo (seo-aeo-geo, seo-technical, seo-onpage, programmatic-seo, content-strategy), searchfit-seo (schema-markup, ai-visibility, internal-linking, technical-seo), seo-audit, optise-helix-aeo-toolkit (bluf-writer, prompt-pack-builder, aeo-tracker), sanity seo-aeo-best-practices, krastor-seo, small-business seo-ai-visibility and review-reputation.
+- Content: krastor voice rules, megapowers humanizing-prose.
+- Build: Framer project skills (cms, component, breakpoint, style, code-components, shaders), karpathy-guidelines.
+- QA: impeccable audit, ui-design-review compare, verify-and-finish.
