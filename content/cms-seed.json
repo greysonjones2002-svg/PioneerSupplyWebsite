@@ -1,0 +1,16 @@
+{
+  "raw": "https://raw.githubusercontent.com/greysonjones2002-svg/PioneerSupplyWebsite/main/public/",
+  "brands": [
+    {"name":"Carhartt","slug":"carhartt","logo":"brands/carhartt-logo.webp","side":"Store","line":"Workwear, kids, hats, jackets, bibs and overalls for men, women and kids","about":"One of the largest Carhartt dealers in WNC. Duck jackets, bibs, overalls, Force shirts, hats and kids sizes on the wall, and anything we are out of goes on the Friday order.","site":"https://www.carhartt.com"},
+    {"name":"Ariat","slug":"ariat","logo":"brands/ariat-logo.svg","side":"Store","line":"Work and western boots, shirts and jeans","about":"Ariat work boots and western boots, plus shirts and jeans. Try them on at the counter; if your size is not on the shelf it can come in on the Friday order.","site":"https://www.ariat.com"},
+    {"name":"Local Boy","slug":"local-boy","logo":"brands/local-boy-logo.png","side":"Store","line":"Outdoor tees and hats for kids and adults","about":"Local Boy Outfitters tees, hoodies and hats in kids and adult sizes. A favorite for game day and the first cold Friday of fall.","site":"https://localboyoutfitters.com"},
+    {"name":"Simply Southern","slug":"simply-southern","logo":"remote:https://cdn11.bigcommerce.com/s-e1qexby34g/images/stencil/250x100/simply_southern-holiday_logo_1793368305__41861.original.png","side":"Store","line":"Graphic tees and gifts","about":"Simply Southern tees in the bright colors and prints people come in asking for by name.","site":"https://simplysouthern.com"},
+    {"name":"Life Is Good","slug":"life-is-good","logo":"brands/life-is-good-logo.png","side":"Store","line":"Tees, hats and gifts","about":"Life Is Good tees and hats, an easy gift for anybody on your list.","site":"https://www.lifeisgood.com"},
+    {"name":"Ole Boy","slug":"ole-boy","logo":"remote:https://oleboy.com/cdn/shop/files/Ole_Boy_Logo_Santa_Hat_black.png?height=148&v=1796315092","side":"Store","line":"Outdoor inspired apparel","about":"Ole Boy outdoor apparel. Pioneer is listed on the Ole Boy store locator.","site":"https://oleboy.com"},
+    {"name":"Lulumac","slug":"lulumac","logo":"","side":"Store","line":"Pullovers and boutique pieces","about":"Lulumac pullovers and boutique pieces on the women's side of the store.","site":""},
+    {"name":"Heybo","slug":"heybo","logo":"","side":"Store","line":"Outdoor tees and performance shirts","about":"Heybo outdoor tees and performance shirts.","site":""},
+    {"name":"Infiltrator","slug":"infiltrator","logo":"brands/infiltrator-ads-logo.png","side":"Yard","line":"Septic chambers and fittings","about":"Infiltrator septic chambers and the parts that go with them, for installers and homeowners working with one.","site":"https://www.infiltratorwater.com"},
+    {"name":"Lane","slug":"lane","logo":"brands/lane-logo.png","side":"Yard","line":"HDPE culvert and drainage pipe","about":"Lane HDPE pipe for driveway culverts and drainage, stacked in the yard on Brown Ave.","site":"https://www.lane-enterprises.com"},
+    {"name":"Bowie","slug":"bowie","logo":"brands/bowie-logo.svg","side":"Yard","line":"Hydroseeders","about":"Bowie hydroseeders and the supplies that go in the tank. Pioneer started in 1979 with grass seed and a hydroseeder.","site":"https://www.bowieindustries.com"}
+  ]
+}
