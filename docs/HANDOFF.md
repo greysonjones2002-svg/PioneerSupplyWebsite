@@ -69,3 +69,8 @@ Greyson wants every relevant skill used. Load them by phase so each is actually 
 - Dominance through proof, never empty superlatives: 47 years, same family, Best of Haywood finishes by year and category, the Asheville airport runway silt fence, Friday special orders that land in days, in house embroidery, stock contractors can count on. Every claim on the site must be backed by something we can show or cite. No "best in the world" type lines.
 - Every product line page answers the real question in the first two sentences (what, what it's for here in the mountains, whether it's in stock, how to get it), then proves it.
 - Run all copy through humanizing-prose, and Krastor voice rules (no dashes). Have Pam or Misty read the About and store copy before launch.
+
+## Added by Greyson 05:10 ET: socials
+- Link socials in the footer, the Visit/contact page and the nav drawer, plus a live social feed strip (latest Instagram and TikTok posts) on home and /news. Done so far: Instagram (instagram.com/pioneersupply) and TikTok (tiktok.com/@pioneersupply) pills in the current footer.
+- Facebook: the public page could not be found (profile 100055086835916 is private; page 57298611850 not found). Ask Pam or Misty for the correct Facebook page URL, then add it to the footer and to sameAs in schema/localbusiness.jsonld.
+- Also add Google Business Profile link once claimed/verified.
