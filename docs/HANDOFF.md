@@ -89,3 +89,8 @@ Greyson wants every relevant skill used. Load them by phase so each is actually 
 ## Repo and Framer wiring (current truth)
 - NOT wired. Framer has no git based deploy for pages; the repo is a mirror and source of truth for code components, schema, content and docs. Code components are uploaded to Framer by hand (upload .txt, fetch inside exec, api.files.write).
 - Option to evaluate in the build: a GitHub Action using the Framer Server API to sync components/ into the project on push to main (no auto publish; publishing stays a manual Greyson approval). Verify the API supports writing code files before promising it.
+
+## GitHub to Framer sync (05:18 ET)
+- Not a plan feature. Framer syncs code with GitHub through marketplace plugins: "GitHub Link" (two way sync of React/TypeScript code components) and "Code Sync". Install GitHub Link in project 28ylq5H0LOrFTyUobQip and point it at this repo's components/ folder so code components stay in lockstep. Pages, layout and CMS still live in Framer; keep mirroring their copy, schema and docs here.
+- Paid plan still needed for the custom domain (site plan), not for git.
+- Rule: every Framer change gets a matching commit here (components, schema, content, build log).
