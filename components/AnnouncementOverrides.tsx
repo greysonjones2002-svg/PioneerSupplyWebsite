@@ -1,12 +1,21 @@
 import * as React from "react"
 import { forwardRef, type ComponentType } from "react"
-import { createStore } from "https://framer.com/m/framer/store.js@^1.0.0"
 
 // Announcement banner overrides. withAnnouncement goes on the banner frame,
 // withDismiss on its close button. Dismissal is remembered per visitor and per
 // announcement text, so a new announcement shows again.
 
-const useStore = createStore({ hidden: false })
+// Tiny shared store (banner and close button live in different layers).
+let state = { hidden: false }
+const subs = new Set<() => void>()
+function useStore(): [typeof state, (s: Partial<typeof state>) => void] {
+    const snap = React.useSyncExternalStore(
+        (cb) => { subs.add(cb); return () => subs.delete(cb) },
+        () => state,
+        () => state
+    )
+    return [snap, (s) => { state = { ...state, ...s }; subs.forEach((f) => f()) }]
+}
 const KEY = "pioneer-announcement-dismissed"
 
 function textKey(el: HTMLElement | null) {
