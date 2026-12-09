@@ -56,3 +56,9 @@ Greyson wants every relevant skill used. Load them by phase so each is actually 
 - Content: krastor voice rules, megapowers humanizing-prose.
 - Build: Framer project skills (cms, component, breakpoint, style, code-components, shaders), karpathy-guidelines.
 - QA: impeccable audit, ui-design-review compare, verify-and-finish.
+
+## Added by Greyson 05:08 ET: real assets everywhere, full coverage
+- **Awards and accolades with real assets and credit lines**: use the actual Best of Haywood badge art (vault assets/awards: 2023 No. 1 badge PNG, 2026 magazine PDF page 40) and The Mountaineer 2025 winners list. Each award shows the official mark, year, category, rank and a credit line ("Best of Haywood, presented by The Mountaineer, 2026") linking to the source. Add the Stormwater Solutions 2017 article (Asheville Regional Airport runway silt fence) as press with citation. Award JSON-LD on the Organization.
+- **Brand logo assets for every brand carried, yard and store**: Carhartt, Ariat, Local Boy, Simply Southern, Life is Good, Heybo, Lulumac, Ole Boy, Judy Blue, Risen, Vervet, Flying Monkey, Infiltrator (ADS), Lane, Bowie, plus every seed, fertilizer, feed and boot brand found on the old site, Instagram, TikTok and Google review photos. Official SVG first (brand site, dealer/press kit), consistent monochrome treatment, linked from a Brands collection to the product lines that carry them.
+- **Inventory coverage, yard and store, nothing left out**: sweep the old site (Wayback), Instagram, TikTok, Google reviews, Tripadvisor and Yelp for every category, product and brand mentioned; build a CMS item for each product line and sub category with a real photo (their own first, licensed or dealer imagery second), answer first copy and brands carried. Flag anything not confirmed for Pam or Misty to verify rather than guessing.
+- Standard: if a section could show a real asset, it must. No placeholder blocks, no typed stand ins for logos.
