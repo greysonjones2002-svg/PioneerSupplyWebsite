@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org",
+  "@type": ["Store", "ClothingStore", "ShoeStore"],
+  "@id": "https://pioneersupplync.com/#business",
+  "name": "Pioneer Supply",
+  "alternateName": "Pioneer Seed & Supply",
+  "foundingDate": "1979",
+  "url": "https://pioneersupplync.com/",
+  "telephone": "+1-828-452-1197",
+  "address": { "@type": "PostalAddress", "streetAddress": "970 Brown Ave", "addressLocality": "Waynesville", "addressRegion": "NC", "postalCode": "28786", "addressCountry": "US" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "14:00" }
+  ],
+  "sameAs": ["https://www.instagram.com/pioneersupply/", "https://www.tiktok.com/@pioneersupply"],
+  "award": ["Best of Haywood 2026: No. 1 Apparel (Men's)", "Best of Haywood 2026: No. 2 Apparel (Women's)", "Best of Haywood 2026: No. 3 Boutique"]
+}
