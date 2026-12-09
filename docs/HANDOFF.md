@@ -80,3 +80,12 @@ Greyson wants every relevant skill used. Load them by phase so each is actually 
 - Placement: a social wheel on the HOME page near the bottom (above Visit), not its own page. A social only page is thin content that ranks for nothing and gets no traffic. The /news page gets the same feed under the blog posts, so the family's posts double as fresh content.
 - Wheel: one horizontal, draggable carousel per network with a tab switcher (Instagram, TikTok), latest 8 to 12 posts, video posts autoplay muted on hover, each card links to the original post. Use an official feed source (Behold for Instagram, TikTok embed/oEmbed) loaded lazily below the fold so it never slows the page. Facebook is a personal profile, so its posts cannot be pulled by any API: link it only.
 - Recommend to the family: convert the Facebook personal profile to a Facebook Page (Meta requires Pages for businesses; Pages get reviews, hours, Meta Business Suite and can be embedded). Not blocking launch.
+
+## Social feed auto update (05:16 ET, Greyson: list it for now)
+- Instagram: Behold feed, family authorizes once (account is a business account). Free plan refreshes about daily; check current plan limits before choosing.
+- TikTok: native embed is single video only. Pick a feed widget (Juicer, Curator or Elfsight) that works inside Framer; verify during build, do not promise until tested.
+- Facebook: personal profile, cannot be fed by any API. Link only until converted to a Page.
+
+## Repo and Framer wiring (current truth)
+- NOT wired. Framer has no git based deploy for pages; the repo is a mirror and source of truth for code components, schema, content and docs. Code components are uploaded to Framer by hand (upload .txt, fetch inside exec, api.files.write).
+- Option to evaluate in the build: a GitHub Action using the Framer Server API to sync components/ into the project on push to main (no auto publish; publishing stays a manual Greyson approval). Verify the API supports writing code files before promising it.
