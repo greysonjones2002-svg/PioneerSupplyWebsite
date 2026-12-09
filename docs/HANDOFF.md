@@ -74,3 +74,9 @@ Greyson wants every relevant skill used. Load them by phase so each is actually 
 - Link socials in the footer, the Visit/contact page and the nav drawer, plus a live social feed strip (latest Instagram and TikTok posts) on home and /news. Done so far: Instagram (instagram.com/pioneersupply) and TikTok (tiktok.com/@pioneersupply) pills in the current footer.
 - Facebook: the public page could not be found (profile 100055086835916 is private; page 57298611850 not found). Ask Pam or Misty for the correct Facebook page URL, then add it to the footer and to sameAs in schema/localbusiness.jsonld.
 - Also add Google Business Profile link once claimed/verified.
+
+## Socials decision (05:13 ET)
+- Confirmed by Greyson: Facebook https://www.facebook.com/profile.php?id=100055086835916, Instagram https://www.instagram.com/pioneersupply/, TikTok https://www.tiktok.com/@pioneersupply. All three now in the Framer footer and in schema sameAs.
+- Placement: a social wheel on the HOME page near the bottom (above Visit), not its own page. A social only page is thin content that ranks for nothing and gets no traffic. The /news page gets the same feed under the blog posts, so the family's posts double as fresh content.
+- Wheel: one horizontal, draggable carousel per network with a tab switcher (Instagram, TikTok), latest 8 to 12 posts, video posts autoplay muted on hover, each card links to the original post. Use an official feed source (Behold for Instagram, TikTok embed/oEmbed) loaded lazily below the fold so it never slows the page. Facebook is a personal profile, so its posts cannot be pulled by any API: link it only.
+- Recommend to the family: convert the Facebook personal profile to a Facebook Page (Meta requires Pages for businesses; Pages get reviews, hours, Meta Business Suite and can be embedded). Not blocking launch.
