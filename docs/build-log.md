@@ -20,3 +20,11 @@
 - Store hub: "Request a quote" button (SgVFuTAVV) added to the embroidery block, links to /uniforms-and-embroidery.
 - Not done through the API (Framer settings only): robots.txt, llms.txt, custom domain, form email verification. Hiding the Brands section on lines with no linked brands needs an array length condition the API does not document; set it in the editor or link brands to every line.
 - Site is NOT published. Publishing waits on Greyson.
+
+## 2026-12-10: Framer stays (Greyson: Framer for this site now, and as the POC)
+- Launch moved one week (extension granted). Build stays in Framer project 28ylq5H0LOrFTyUobQip; this repo mirrors it.
+- Removed the store hub "Request a quote" button (Greyson: no quote push yet). Quote wording remaining on /uniforms-and-embroidery, /contact and /pro title is pending his call.
+- Phone pass: 70 horizontal rows across all 19 phone breakpoints that squeezed text into narrow columns now stack vertically at full width (any row with a child min width of 200px or more, or a fixed width of 300px or more). Screenshot checked: home, /yard, /store, /brands, /pro, /visit, /our-story, /uniforms-and-embroidery, /tools/grass-seed-calculator.
+- Social share images set: site default storefront-brown-ave; /yard and /pro yard-pipe-flatbed; /store store-carhartt-cubbies; /uniforms-and-embroidery store-boutique-floor; /our-story yard-jr-culvert.
+- Forms: Pro Desk form and Embroidery form both send to pioneersupply@att.net, status unverified in Framer. Someone with that inbox must click Framer's verification email or submissions will not arrive.
+- Still Framer-settings-only: robots.txt, llms.txt, custom domain and redirect, analytics toggle.
