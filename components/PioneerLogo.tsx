@@ -17,5 +17,5 @@ export default function PioneerLogo(props) {
     )
 }
 
-PioneerLogo.defaultProps = { color: "#EADFC8" }
+PioneerLogo.defaultProps = { color: "#C2A27A" }
 addPropertyControls(PioneerLogo, { color: { type: ControlType.Color, title: "Color" } })

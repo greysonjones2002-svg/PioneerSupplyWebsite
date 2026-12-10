@@ -68,19 +68,19 @@ export default function SocialWheel(props: Props) {
 
     const pill = (t: "Instagram" | "TikTok") => (
         <button key={t} type="button" onClick={() => setTab(t)} aria-pressed={tab === t}
-            style={{ position: "relative", height: 44, padding: "0 20px", borderRadius: 999, border: 0, background: "transparent", cursor: "pointer", fontFamily: "inherit", fontSize: 14, fontWeight: 600, color: tab === t ? "#141110" : "#EADFC8" }}>
-            {tab === t && <motion.span layoutId="socialtab" transition={{ type: "spring", stiffness: 420, damping: 36 }} style={{ position: "absolute", inset: 0, borderRadius: 999, background: "#EADFC8" }} />}
+            style={{ position: "relative", height: 44, padding: "0 20px", borderRadius: 999, border: 0, background: "transparent", cursor: "pointer", fontFamily: "inherit", fontSize: 14, fontWeight: 600, color: tab === t ? "#141110" : "#C2A27A" }}>
+            {tab === t && <motion.span layoutId="socialtab" transition={{ type: "spring", stiffness: 420, damping: 36 }} style={{ position: "absolute", inset: 0, borderRadius: 999, background: "#C2A27A" }} />}
             <span style={{ position: "relative" }}>{t}</span>
         </button>
     )
     const link = (href: string, t: string) => (
-        <a href={href} target="_blank" rel="noopener" style={{ display: "inline-flex", alignItems: "center", height: 44, padding: "0 18px", borderRadius: 999, border: "1px solid rgba(234,223,200,0.18)", color: "#EADFC8", textDecoration: "none", fontSize: 14, fontWeight: 600 }}>{t}</a>
+        <a href={href} target="_blank" rel="noopener" style={{ display: "inline-flex", alignItems: "center", height: 44, padding: "0 18px", borderRadius: 999, border: "1px solid rgba(194,162,122,0.18)", color: "#C2A27A", textDecoration: "none", fontSize: 14, fontWeight: 600 }}>{t}</a>
     )
 
     return (
         <div style={{ ...style, display: "flex", flexDirection: "column", gap: 28, fontFamily: "'Schibsted Grotesk', sans-serif", color: "#F3F3F1" }}>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 12, justifyContent: "space-between", alignItems: "center" }}>
-                <div role="tablist" style={{ display: "inline-flex", gap: 4, padding: 4, borderRadius: 999, border: "1px solid rgba(234,223,200,0.14)" }}>{pill("TikTok")}{pill("Instagram")}</div>
+                <div role="tablist" style={{ display: "inline-flex", gap: 4, padding: 4, borderRadius: 999, border: "1px solid rgba(194,162,122,0.14)" }}>{pill("TikTok")}{pill("Instagram")}</div>
                 <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
                     {link(instagramUrl, "Follow on Instagram")}{link(tiktokUrl, "Follow on TikTok")}{link(facebookUrl, "Facebook")}
                 </div>
@@ -93,11 +93,11 @@ export default function SocialWheel(props: Props) {
                         {items.map((p, i) => (
                             <motion.a key={p.link + i} href={p.link} target="_blank" rel="noopener" draggable={false}
                                 whileHover={reduce ? undefined : { y: -6 }} transition={{ type: "spring", stiffness: 300, damping: 26 }}
-                                style={{ position: "relative", width: 240, aspectRatio: "9 / 16", borderRadius: 22, overflow: "hidden", background: "#1E1A18", border: "1px solid rgba(234,223,200,0.12)", flexShrink: 0, textDecoration: "none", color: "#F3F3F1" }}>
+                                style={{ position: "relative", width: 240, aspectRatio: "9 / 16", borderRadius: 22, overflow: "hidden", background: "#1E1A18", border: "1px solid rgba(194,162,122,0.12)", flexShrink: 0, textDecoration: "none", color: "#F3F3F1" }}>
                                 {p.image && <img src={p.image} alt={p.caption} loading="lazy" draggable={false} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />}
                                 <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(20,17,16,0) 45%, rgba(20,17,16,0.88) 100%)" }} />
                                 <div style={{ position: "absolute", left: 16, right: 16, bottom: 16, display: "flex", flexDirection: "column", gap: 6 }}>
-                                    {p.meta && <span style={{ fontSize: 12, letterSpacing: "0.08em", textTransform: "uppercase", color: "#EADFC8", fontWeight: 600 }}>{p.meta}</span>}
+                                    {p.meta && <span style={{ fontSize: 12, letterSpacing: "0.08em", textTransform: "uppercase", color: "#C2A27A", fontWeight: 600 }}>{p.meta}</span>}
                                     <span style={{ fontSize: 15, lineHeight: 1.35, fontWeight: 500 }}>{p.caption}</span>
                                 </div>
                             </motion.a>

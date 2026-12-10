@@ -67,7 +67,7 @@ export default function HillsideCrossSection({ style }: Props) {
         return (
             <div style={{ ...style, display: "grid", gap: 12, gridTemplateColumns: "repeat(auto-fit,minmax(200px,1fr))", fontFamily: "'Schibsted Grotesk', sans-serif" }}>
                 {STEPS.map((s) => (
-                    <a key={s.title} href={s.href} style={{ padding: 20, borderRadius: 20, border: "1px solid rgba(234,223,200,0.14)", color: "#F3F3F1", textDecoration: "none" }}>
+                    <a key={s.title} href={s.href} style={{ padding: 20, borderRadius: 20, border: "1px solid rgba(194,162,122,0.14)", color: "#F3F3F1", textDecoration: "none" }}>
                         <div style={{ fontFamily: "'Big Shoulders', sans-serif", fontSize: 28, fontWeight: 800 }}>{s.title}</div>
                         <div style={{ color: "#ABA49B", fontSize: 15, lineHeight: 1.5 }}>{s.body}</div>
                     </a>
@@ -130,7 +130,7 @@ export default function HillsideCrossSection({ style }: Props) {
                     <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(180px,1fr))", gap: 10, fontFamily: "'Schibsted Grotesk', sans-serif" }}>
                         {STEPS.map((s, i) => (
                             <motion.a key={s.title} href={s.href} animate={{ opacity: i === active ? 1 : 0.42, y: i === active ? 0 : 4 }} transition={{ duration: 0.4, ease: EASE }}
-                                style={{ display: "flex", flexDirection: "column", gap: 4, padding: "14px 16px", borderRadius: 18, border: `1px solid ${i === active ? "rgba(234,223,200,0.32)" : "rgba(234,223,200,0.1)"}`, textDecoration: "none", color: "#F3F3F1", minHeight: 44 }}>
+                                style={{ display: "flex", flexDirection: "column", gap: 4, padding: "14px 16px", borderRadius: 18, border: `1px solid ${i === active ? "rgba(194,162,122,0.32)" : "rgba(194,162,122,0.1)"}`, textDecoration: "none", color: "#F3F3F1", minHeight: 44 }}>
                                 <span style={{ fontFamily: "'Big Shoulders', sans-serif", fontWeight: 800, fontSize: 24 }}>{s.title}</span>
                                 <span style={{ fontSize: 14, lineHeight: 1.45, color: "#ABA49B" }}>{s.body}</span>
                             </motion.a>

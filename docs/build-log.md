@@ -37,3 +37,8 @@ Greyson: for now the site is purely a page that converts. Three actions only: ca
 - /contact: the uniform quote card is now a Facebook message card.
 - Removed remaining "quote" wording (uniforms step 3, /pro search title now "Bulk Orders").
 - Forms are no longer a lead path, so the unverified form email no longer blocks launch.
+
+## 2026-12-10 (night): nav fix, brand colors, map
+- Nav fix: the fixed Nav Wrap had pointer-events none, which the banner and nav island inherited, so no nav link, Call button, menu button or banner button could be clicked. Set pointer-events auto on the Announcement (GkSGYBgdt) and the nav instance (ENPdCWjsQ); the wrap itself stays none so it never blocks the page.
+- Brand colors per Greyson: deep green, light brown, black. Token Pioneer Red renamed Pioneer Green #1F3D2C; Door Cream renamed Saddle Brown #C2A27A; Hairline on Black now rgba(194,162,122,0.16). 8 hardcoded red canvas layers moved onto the green token. Code components recolored (cream to brown; yard pill green; calculator call button brown with black text). The red "Closed" dot in the hours widget stays red on purpose.
+- Map: new StoreMap code component (Google Maps embed, no API key) on /visit under the storefront photo, and as a map section at the bottom of home. Iframes do not render in Framer screenshots, so check it in preview.

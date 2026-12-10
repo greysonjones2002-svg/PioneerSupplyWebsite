@@ -76,8 +76,8 @@ export default function OpenNowHours(props: Props) {
         }
     }
     const ink = dark ? "#F3F3F1" : "#141110"
-    const muted = dark ? "rgba(234,223,200,0.7)" : "#57514B"
-    const line = dark ? "rgba(234,223,200,0.14)" : "rgba(20,17,16,0.12)"
+    const muted = dark ? "rgba(194,162,122,0.7)" : "#57514B"
+    const line = dark ? "rgba(194,162,122,0.14)" : "rgba(20,17,16,0.12)"
     const rows = [
         ["Monday to Friday", `${fmt(weekdayOpen)} to ${fmt(weekdayClose)}`],
         ["Saturday", saturdayOpenDay ? `${fmt(saturdayOpen)} to ${fmt(saturdayClose)}` : "Closed"],

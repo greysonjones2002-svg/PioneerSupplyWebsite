@@ -7,8 +7,8 @@ Direction: hometown yard signage meets a well kept store. Colors come from the l
 | Truck Black | #141110 | Primary dark surface |
 | Truck Black Raised | #1E1A18 | Raised dark surface |
 | Plain White | #F3F3F1 | Light surface (neutral, not cream) |
-| Pioneer Red | #C0342B | Accent, CTAs, proof band |
-| Door Cream | #EADFC8 | Wordmark and small accents on black only |
+| Pioneer Green | #1F3D2C | Accent, CTA bands, banner, proof band (was Pioneer Red #C0342B until Dec 10 2026) |
+| Saddle Brown | #C2A27A | Light brown: primary buttons on green, labels and accents on black (was Door Cream #EADFC8) |
 | Muted on Black | #ABA49B | Secondary text on dark |
 | Muted on White | #57514B | Secondary text on light |
 

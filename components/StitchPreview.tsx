@@ -40,7 +40,7 @@ export default function StitchPreview({ text, style }: Props) {
                 {/* chest patch */}
                 <div style={{ position: "absolute", left: "8%", top: "30%", width: "34%", aspectRatio: "1.6 / 1", display: "flex", alignItems: "center", justifyContent: "center" }}>
                     <svg viewBox="0 0 160 100" style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }} aria-hidden="true">
-                        <motion.rect x="4" y="4" width="152" height="92" rx="14" fill="none" stroke="#EADFC8" strokeWidth="2" strokeDasharray="5 4"
+                        <motion.rect x="4" y="4" width="152" height="92" rx="14" fill="none" stroke="#C2A27A" strokeWidth="2" strokeDasharray="5 4"
                             initial={{ pathLength: 0 }} animate={{ pathLength: draw }} transition={{ duration: 1.4, ease: EASE }} />
                     </svg>
                     {logo ? (
@@ -48,13 +48,13 @@ export default function StitchPreview({ text, style }: Props) {
                             style={{ maxWidth: "76%", maxHeight: "70%", objectFit: "contain", filter: "drop-shadow(0 1px 0 rgba(0,0,0,0.35))" }} />
                     ) : (
                         <motion.span initial={{ opacity: 0, y: 6 }} animate={{ opacity: draw, y: 0 }} transition={{ duration: 0.8, delay: 0.9, ease: EASE }}
-                            style={{ fontFamily: "'Big Shoulders', sans-serif", fontWeight: 800, fontSize: "clamp(18px, 3.4vw, 34px)", color: "#EADFC8", letterSpacing: "0.02em", textShadow: "0 1px 0 rgba(0,0,0,0.4)" }}>
+                            style={{ fontFamily: "'Big Shoulders', sans-serif", fontWeight: 800, fontSize: "clamp(18px, 3.4vw, 34px)", color: "#C2A27A", letterSpacing: "0.02em", textShadow: "0 1px 0 rgba(0,0,0,0.4)" }}>
                             {text}
                         </motion.span>
                     )}
                 </div>
             </div>
-            <label style={{ display: "inline-flex", alignSelf: "flex-start", alignItems: "center", gap: 10, minHeight: 44, padding: "0 18px", borderRadius: 999, border: "1px solid rgba(234,223,200,0.2)", color: "#EADFC8", fontSize: 14, fontWeight: 600, cursor: "pointer" }}>
+            <label style={{ display: "inline-flex", alignSelf: "flex-start", alignItems: "center", gap: 10, minHeight: 44, padding: "0 18px", borderRadius: 999, border: "1px solid rgba(194,162,122,0.2)", color: "#C2A27A", fontSize: 14, fontWeight: 600, cursor: "pointer" }}>
                 <input type="file" accept="image/png,image/jpeg,image/svg+xml" style={{ position: "absolute", width: 1, height: 1, opacity: 0 }}
                     onChange={(e) => { const f = e.target.files?.[0]; if (f) setLogo(URL.createObjectURL(f)) }} />
                 Try your logo on the chest

@@ -132,10 +132,10 @@ export default function CulvertPushThrough(props) {
                         initial={{ opacity: 0, y: 24, filter: "blur(10px)" }}
                         animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
                         transition={{ duration: 1.2, ease: EASE }}
-                        style={{ width: "min(560px, 78vw)", height: "auto", filter: "drop-shadow(0 0 40px rgba(234,223,200,0.18))" }}
+                        style={{ width: "min(560px, 78vw)", height: "auto", filter: "drop-shadow(0 0 40px rgba(194,162,122,0.18))" }}
                     />
                     <motion.div style={{ opacity: textOpacity, y: textY, textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center", gap: 18 }}>
-                        <motion.span initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5, duration: 0.8 }} style={{ color: "#EADFC8", font: "600 13px/1 'Schibsted Grotesk', sans-serif", letterSpacing: "0.08em" }}>
+                        <motion.span initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5, duration: 0.8 }} style={{ color: "#C2A27A", font: "600 13px/1 'Schibsted Grotesk', sans-serif", letterSpacing: "0.08em" }}>
                             {kicker}
                         </motion.span>
                         <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.35, duration: 1, ease: EASE }} style={{ margin: 0, color: "#F3F3F1", font: "800 clamp(44px, 6.4vw, 88px)/0.95 'Big Shoulders', sans-serif", maxWidth: 900 }}>
@@ -144,7 +144,7 @@ export default function CulvertPushThrough(props) {
                         <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.7, duration: 0.8 }} style={{ margin: 0, color: "#ABA49B", font: "400 18px/1.5 'Schibsted Grotesk', sans-serif", maxWidth: 560 }}>
                             {subline}
                         </motion.p>
-                        <motion.span initial={{ opacity: 0 }} animate={{ opacity: [0, 1, 0.35, 1] }} transition={{ delay: 1.4, duration: 2.4, repeat: Infinity, repeatDelay: 1 }} style={{ marginTop: 18, color: "rgba(234,223,200,0.6)", font: "500 12px/1 'Schibsted Grotesk', sans-serif", letterSpacing: "0.12em" }}>
+                        <motion.span initial={{ opacity: 0 }} animate={{ opacity: [0, 1, 0.35, 1] }} transition={{ delay: 1.4, duration: 2.4, repeat: Infinity, repeatDelay: 1 }} style={{ marginTop: 18, color: "rgba(194,162,122,0.6)", font: "500 12px/1 'Schibsted Grotesk', sans-serif", letterSpacing: "0.12em" }}>
                             SCROLL INTO THE YARD
                         </motion.span>
                     </motion.div>
@@ -156,11 +156,11 @@ export default function CulvertPushThrough(props) {
                         <h2 style={{ margin: 0, color: "#F3F3F1", font: "800 clamp(40px, 5.2vw, 72px)/0.95 'Big Shoulders', sans-serif" }}>{endHeadline}</h2>
                         <p style={{ margin: 0, color: "rgba(243,243,241,0.84)", font: "400 18px/1.5 'Schibsted Grotesk', sans-serif", maxWidth: 560 }}>{endSubline}</p>
                         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 8 }}>
-                            <motion.a href={yardLink} whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }} style={{ ...pillBase, background: "#C0342B" }}>
+                            <motion.a href={yardLink} whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }} style={{ ...pillBase, background: "#1F3D2C" }}>
                                 Shop the yard <span style={{ ...dot, background: "rgba(0,0,0,0.2)" }}>→</span>
                             </motion.a>
-                            <motion.a href={storeLink} whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }} style={{ ...pillBase, background: "rgba(234,223,200,0.1)", border: "1px solid rgba(234,223,200,0.2)", backdropFilter: "blur(10px)" }}>
-                                Shop the store <span style={{ ...dot, background: "rgba(234,223,200,0.12)" }}>→</span>
+                            <motion.a href={storeLink} whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }} style={{ ...pillBase, background: "rgba(194,162,122,0.1)", border: "1px solid rgba(194,162,122,0.2)", backdropFilter: "blur(10px)" }}>
+                                Shop the store <span style={{ ...dot, background: "rgba(194,162,122,0.12)" }}>→</span>
                             </motion.a>
                         </div>
                     </div>
