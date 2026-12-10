@@ -28,3 +28,12 @@
 - Social share images set: site default storefront-brown-ave; /yard and /pro yard-pipe-flatbed; /store store-carhartt-cubbies; /uniforms-and-embroidery store-boutique-floor; /our-story yard-jr-culvert.
 - Forms: Pro Desk form and Embroidery form both send to pioneersupply@att.net, status unverified in Framer. Someone with that inbox must click Framer's verification email or submissions will not arrive.
 - Still Framer-settings-only: robots.txt, llms.txt, custom domain and redirect, analytics toggle.
+
+## 2026-12-10 (evening): conversion focus
+Greyson: for now the site is purely a page that converts. Three actions only: call, walk in (directions), or message on Facebook.
+- Added "Message us on Facebook" (https://www.facebook.com/profile.php?id=100055086835916, new tab) beside Call and Get directions in all 16 call-ahead bands.
+- Home: the red call-ahead band (call, directions, Facebook) now sits directly under the hero.
+- /pro and /uniforms-and-embroidery: forms hidden (not deleted); replaced by call, directions and Facebook buttons. Copy changed from send/email/quote to call, stop by or message.
+- /contact: the uniform quote card is now a Facebook message card.
+- Removed remaining "quote" wording (uniforms step 3, /pro search title now "Bulk Orders").
+- Forms are no longer a lead path, so the unverified form email no longer blocks launch.
