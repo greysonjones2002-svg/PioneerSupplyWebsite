@@ -47,3 +47,11 @@ Greyson: for now the site is purely a page that converts. Three actions only: ca
 Greyson did not like the culvert porthole hero with Jr; wanted the plain version back and Jr in the About section.
 - CulvertPushThrough now has a "Culvert story" toggle, off by default. Off renders a static full-screen hero: yard photo, logo, kicker, headline, subline, Shop the yard and Shop the store pills, hours. Turn the toggle on in Framer to bring the scroll story back.
 - Home About section: Jr culvert photo (OCG4mFSqR, 520px, 22px radius) and his caption (a_AV5Encg) under "Pam and Jr started with grass seed and a hydroseeder in 1979."
+
+## 2026-12-11: no call-ahead or ready-when-you-arrive promise
+Greyson: remove the "call in and it's ready" part.
+- Band headline "Call ahead. It'll be ready when you pull in." is now "Come see us on Brown Ave." on all 13 pages that had it, including home. Buttons, address and hours unchanged.
+- Hero buttons "Call ahead (828) 452-1197" now "Call (828) 452-1197" on /yard and the yard and store detail templates.
+- /yard and /store closers, home Yard card copy, calculator closer, /visit "Call ahead" card: promise removed.
+- /pro: headline "The yard, built for contractors."; "Order ahead" row hidden on all breakpoints; search title now "Bulk Orders, Accounts, Delivery".
+- CMS: grass seed, pasture and food plot, septic, erosion control yard lines and three FAQs rewritten without call ahead, staged or ready promises. /yard meta description trimmed.
