@@ -42,3 +42,8 @@ Greyson: for now the site is purely a page that converts. Three actions only: ca
 - Nav fix: the fixed Nav Wrap had pointer-events none, which the banner and nav island inherited, so no nav link, Call button, menu button or banner button could be clicked. Set pointer-events auto on the Announcement (GkSGYBgdt) and the nav instance (ENPdCWjsQ); the wrap itself stays none so it never blocks the page.
 - Brand colors per Greyson: deep green, light brown, black. Token Pioneer Red renamed Pioneer Green #1F3D2C; Door Cream renamed Saddle Brown #C2A27A; Hairline on Black now rgba(194,162,122,0.16). 8 hardcoded red canvas layers moved onto the green token. Code components recolored (cream to brown; yard pill green; calculator call button brown with black text). The red "Closed" dot in the hours widget stays red on purpose.
 - Map: new StoreMap code component (Google Maps embed, no API key) on /visit under the storefront photo, and as a map section at the bottom of home. Iframes do not render in Framer screenshots, so check it in preview.
+
+## 2026-12-10 (late): hero back to plain, Jr moves to About
+Greyson did not like the culvert porthole hero with Jr; wanted the plain version back and Jr in the About section.
+- CulvertPushThrough now has a "Culvert story" toggle, off by default. Off renders a static full-screen hero: yard photo, logo, kicker, headline, subline, Shop the yard and Shop the store pills, hours. Turn the toggle on in Framer to bring the scroll story back.
+- Home About section: Jr culvert photo (OCG4mFSqR, 520px, 22px radius) and his caption (a_AV5Encg) under "Pam and Jr started with grass seed and a hydroseeder in 1979."

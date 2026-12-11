@@ -33,6 +33,7 @@ export default function CulvertPushThrough(props) {
         yardLink,
         storeLink,
         hours,
+        story,
     } = props
     const ref = React.useRef<HTMLDivElement>(null)
     const reduce = useReducedMotion()
@@ -86,6 +87,25 @@ export default function CulvertPushThrough(props) {
     const fonts = (
         <style>{`@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@700;800;900&family=Schibsted+Grotesk:wght@400;500;600&display=swap');`}</style>
     )
+
+    if (!story) {
+        return (
+            <section style={{ position: "relative", minHeight: "100vh", width: "100%", background: "#141110", overflow: "hidden", display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "center", gap: 28, padding: "20vh 6vw 9vh", textAlign: "center", boxSizing: "border-box" }}>
+                {fonts}
+                <motion.img src={yardImage?.src} alt={yardImage?.alt || ""} initial={{ scale: 1.08 }} animate={{ scale: 1 }} transition={{ duration: 2.4, ease: EASE }} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />
+                <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(20,17,16,0.55) 0%, rgba(20,17,16,0.7) 55%, rgba(20,17,16,0.95) 100%)" }} />
+                <motion.img src={logo?.src} alt="Pioneer Supply" initial={{ opacity: 0, y: 24, filter: "blur(10px)" }} animate={{ opacity: 1, y: 0, filter: "blur(0px)" }} transition={{ duration: 1.2, ease: EASE }} style={{ position: "relative", width: "min(520px, 78vw)", height: "auto", filter: "drop-shadow(0 0 40px rgba(194,162,122,0.18))" }} />
+                <motion.span initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5, duration: 0.8 }} style={{ position: "relative", color: "#C2A27A", font: "600 13px/1 'Schibsted Grotesk', sans-serif", letterSpacing: "0.08em" }}>{kicker}</motion.span>
+                <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.35, duration: 1, ease: EASE }} style={{ position: "relative", margin: 0, color: "#F3F3F1", font: "800 clamp(44px, 6.4vw, 88px)/0.95 'Big Shoulders', sans-serif", maxWidth: 900 }}>{headline}</motion.h1>
+                <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.7, duration: 0.8 }} style={{ position: "relative", margin: 0, color: "rgba(243,243,241,0.8)", font: "400 18px/1.5 'Schibsted Grotesk', sans-serif", maxWidth: 560 }}>{subline}</motion.p>
+                <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.9, duration: 0.8, ease: EASE }} style={{ position: "relative", display: "flex", gap: 12, flexWrap: "wrap", justifyContent: "center", marginTop: 8 }}>
+                    <motion.a href={yardLink} whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }} style={{ ...pillBase, background: "#1F3D2C" }}>Shop the yard <span style={{ ...dot, background: "rgba(0,0,0,0.2)" }}>→</span></motion.a>
+                    <motion.a href={storeLink} whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }} style={{ ...pillBase, background: "rgba(194,162,122,0.12)", border: "1px solid rgba(194,162,122,0.25)", backdropFilter: "blur(10px)" }}>Shop the store <span style={{ ...dot, background: "rgba(194,162,122,0.14)" }}>→</span></motion.a>
+                </motion.div>
+                <p style={{ position: "relative", margin: 0, whiteSpace: "pre-line", color: "rgba(243,243,241,0.7)", font: "500 14px/1.6 'Schibsted Grotesk', sans-serif" }}>{hours}</p>
+            </section>
+        )
+    }
 
     if (reduce) {
         return (
@@ -179,6 +199,7 @@ CulvertPushThrough.defaultProps = {
     endSubline: "Contractors load up out back. Everybody else shops up front. Same family behind the counter for 47 years.",
     yardLink: "/#yard",
     storeLink: "/#store",
+    story: false,
     hours: "Mon to Fri 8 to 5 · Sat 10 to 2\n970 Brown Ave, Waynesville",
 }
 
@@ -194,4 +215,5 @@ addPropertyControls(CulvertPushThrough, {
     yardLink: { type: ControlType.Link },
     storeLink: { type: ControlType.Link },
     hours: { type: ControlType.String },
+    story: { type: ControlType.Boolean, title: "Culvert story", defaultValue: false },
 })
