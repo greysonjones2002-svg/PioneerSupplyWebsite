@@ -55,3 +55,11 @@ Greyson: remove the "call in and it's ready" part.
 - /yard and /store closers, home Yard card copy, calculator closer, /visit "Call ahead" card: promise removed.
 - /pro: headline "The yard, built for contractors."; "Order ahead" row hidden on all breakpoints; search title now "Bulk Orders, Accounts, Delivery".
 - CMS: grass seed, pasture and food plot, septic, erosion control yard lines and three FAQs rewritten without call ahead, staged or ready promises. /yard meta description trimmed.
+
+## 2026-12-11: socials auto update, real yard photos, SEO and accessibility pass
+Greyson: implement the full blueprint in one pass; socials must update themselves; no rentals; Facebook link stays; Saturday 10 to 2.
+- Social wheel: TikTok tab is now TikTok's official creator profile embed (@pioneersupply), which always shows the latest videos. The hand loaded cards stay underneath as the fallback if TikTok's script is blocked. Instagram updates itself the moment a Behold JSON feed URL is pasted into the component (Pioneer authorizes Behold once).
+- Real photos from Pioneer's own old site (thepioneersupply.blog, their 2022 shoot) on every yard line: grass seed pallets, seed warehouse, straw blanket and tractor, hydroseeded slope, HDPE pipe, septic parts, lime and fertilizer racks, feed and supplies. Files in public/img/yard-*.jpg. No yard line reuses the storefront photo anymore.
+- Titles all under 60 characters, descriptions under 155, home has its own metadata. /yard had four H1s; the three stat numbers are now H2. Alt text added to the three images missing it.
+- Site schema sameAs now lists both Facebook pages.
+- No rental mentions anywhere on the site, CMS or code (checked).
