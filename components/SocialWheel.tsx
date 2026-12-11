@@ -45,6 +45,24 @@ function useBehold(url: string): Post[] | null {
     return data
 }
 
+// TikTok's own creator profile embed: always shows the account's latest videos, no keys.
+function TikTokProfile({ handle, children }: { handle: string; children?: React.ReactNode }) {
+    React.useEffect(() => {
+        const s = document.createElement("script")
+        s.src = "https://www.tiktok.com/embed.js"
+        s.async = true
+        document.body.appendChild(s)
+        return () => { s.remove() }
+    }, [handle])
+    return (
+        <div style={{ width: "100%", display: "flex", justifyContent: "center" }}>
+            <blockquote className="tiktok-embed" cite={"https://www.tiktok.com/@" + handle} data-unique-id={handle} data-embed-type="creator" style={{ maxWidth: 780, minWidth: 288, width: "100%", margin: 0 }}>
+                <section>{children}</section>
+            </blockquote>
+        </div>
+    )
+}
+
 /**
  * @framerSupportedLayoutWidth fixed
  * @framerSupportedLayoutHeight auto
@@ -54,6 +72,8 @@ export default function SocialWheel(props: Props) {
     const reduce = useReducedMotion()
     const [tab, setTab] = React.useState<"Instagram" | "TikTok">("TikTok")
     const live = useBehold(beholdFeedUrl)
+    const tiktokHandle = ((tiktokUrl || "").match(/@([A-Za-z0-9._]+)/) || [])[1] || ""
+    const tiktokLive = tab === "TikTok" && !!tiktokHandle
     const items: Post[] = (tab === "Instagram" && live && live.length ? live : (posts || []).filter((p) => p.network === tab)) as Post[]
     const track = React.useRef<HTMLDivElement>(null)
     const wrap = React.useRef<HTMLDivElement>(null)
@@ -85,6 +105,7 @@ export default function SocialWheel(props: Props) {
                     {link(instagramUrl, "Follow on Instagram")}{link(tiktokUrl, "Follow on TikTok")}{link(facebookUrl, "Facebook")}
                 </div>
             </div>
+            {(() => { const strip = (
             <div ref={wrap} style={{ overflow: "hidden", cursor: "grab" }}>
                 <AnimatePresence mode="wait" initial={false}>
                     <motion.div key={tab} ref={track} drag={reduce ? false : "x"} dragConstraints={{ left: -limit, right: 0 }} dragElastic={0.08}
@@ -105,6 +126,7 @@ export default function SocialWheel(props: Props) {
                     </motion.div>
                 </AnimatePresence>
             </div>
+            ); return tiktokLive ? <TikTokProfile handle={tiktokHandle}>{strip}</TikTokProfile> : strip })()}
         </div>
     )
 }
