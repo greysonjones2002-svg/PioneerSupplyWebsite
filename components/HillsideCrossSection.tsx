@@ -24,7 +24,7 @@ const STEPS = [
     { at: 0.08, title: "Seed", body: "Fescue and slope mixes by the pound or the pallet.", href: "/yard/grass-seed" },
     { at: 0.24, title: "Hydroseed", body: "Bowie units, mulch and tackifier that hold seed on a grade.", href: "/yard/hydroseeding" },
     { at: 0.4, title: "Erosion control", body: "Silt fence and blankets until the roots take over.", href: "/yard/erosion-control" },
-    { at: 0.58, title: "Culvert", body: "Lane HDPE under the driveway, sized for the ditch.", href: "/yard/culvert-and-drainage-pipe" },
+    { at: 0.58, title: "Culvert", body: "Lane metal or plastic under the driveway, sized for the ditch.", href: "/yard/culvert-and-drainage-pipe" },
     { at: 0.76, title: "Septic", body: "Infiltrator chambers in the drain field.", href: "/yard/septic-supplies" },
 ]
 

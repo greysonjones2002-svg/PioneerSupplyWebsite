@@ -63,3 +63,8 @@ Greyson: implement the full blueprint in one pass; socials must update themselve
 - Titles all under 60 characters, descriptions under 155, home has its own metadata. /yard had four H1s; the three stat numbers are now H2. Alt text added to the three images missing it.
 - Site schema sameAs now lists both Facebook pages.
 - No rental mentions anywhere on the site, CMS or code (checked).
+
+## 2026-12-11: no ADS; Lane metal and plastic pipe
+Greyson: Pioneer no longer buys from ADS; pipe is Lane, metal and plastic.
+- Infiltrator brand tile no longer shows the ADS logo (shows the Infiltrator wordmark). Open question: Infiltrator is an ADS company; confirm whether Pioneer still carries Infiltrator septic.
+- Lane brand, culvert and drainage pipe line (summary, answer, list, SEO description), Lane FAQ, home yard list and the hillside scene now say Lane metal and plastic pipe instead of Lane HDPE.
