@@ -1,0 +1,5860 @@
+{
+ "site": {
+  "metadata": {
+   "title": "Pioneer Supply | Seed, Supply and Carhartt in Waynesville NC",
+   "description": "Family owned since 1979. Grass seed, erosion control, culvert pipe, septic, Carhartt, Ariat and a Best of Haywood boutique at 970 Brown Ave, Waynesville NC.",
+   "socialImage": "https://framerusercontent.com/images/7tFU3j6RlC4K0gzBTNAHtNJQU.jpg",
+   "favicon": null,
+   "appleTouchIcon": null
+  },
+  "tokens": [
+   {
+    "id": "CHNtLdsnW",
+    "name": "Truck Black",
+    "value": "#141110"
+   },
+   {
+    "id": "DaHt06Ucc",
+    "name": "Truck Black Raised",
+    "value": "#1E1A18"
+   },
+   {
+    "id": "EHtGprsET",
+    "name": "Plain White",
+    "value": "#F3F3F1"
+   },
+   {
+    "id": "BdxJZi8Cc",
+    "name": "Pioneer Green",
+    "value": "#1F3D2C"
+   },
+   {
+    "id": "oxRXuixBI",
+    "name": "Saddle Brown",
+    "value": "#C2A27A"
+   },
+   {
+    "id": "An2M3FiMp",
+    "name": "Muted on Black",
+    "value": "#ABA49B"
+   },
+   {
+    "id": "QHcCpMnI4",
+    "name": "Muted on White",
+    "value": "#57514B"
+   },
+   {
+    "id": "ICcTahm6e",
+    "name": "Hairline on Black",
+    "value": "rgba(194,162,122,0.16)"
+   },
+   {
+    "id": "JYJEFJiCA",
+    "name": "Hairline on White",
+    "value": "rgba(20,17,16,0.12)"
+   }
+  ],
+  "customCode": [
+   {
+    "name": "Schema calculator",
+    "placement": "headEnd",
+    "pageIds": [
+     "SrcqU3jCH"
+    ],
+    "disabled": false,
+    "code": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebApplication\",\"name\":\"Grass Seed Calculator\",\"url\":\"https://pioneersupplync.com/tools/grass-seed-calculator\",\"applicationCategory\":\"UtilitiesApplication\",\"operatingSystem\":\"Any\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"USD\"},\"provider\":{\"@id\":\"https://pioneersupplync.com/#store\"},\"description\":\"Grass seed, lime and starter fertilizer calculator using NC State Extension lawn seeding rates.\"}</script>"
+   },
+   {
+    "name": "Schema about",
+    "placement": "headEnd",
+    "pageIds": [
+     "PThj496Y1"
+    ],
+    "disabled": false,
+    "code": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"AboutPage\",\"name\":\"Our Story\",\"url\":\"https://pioneersupplync.com/our-story\",\"about\":{\"@id\":\"https://pioneersupplync.com/#store\"}}</script>"
+   },
+   {
+    "name": "Schema contact",
+    "placement": "headEnd",
+    "pageIds": [
+     "OZKbc_8xG"
+    ],
+    "disabled": false,
+    "code": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"ContactPage\",\"url\":\"https://pioneersupplync.com/contact\",\"about\":{\"@id\":\"https://pioneersupplync.com/#store\"}}</script>"
+   },
+   {
+    "name": "Schema store sitewide",
+    "placement": "headEnd",
+    "pageIds": [],
+    "disabled": false,
+    "code": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":[\"Store\",\"ClothingStore\",\"ShoeStore\"],\"@id\":\"https://pioneersupplync.com/#store\",\"name\":\"Pioneer Supply\",\"alternateName\":\"Pioneer Seed & Supply\",\"foundingDate\":\"1979\",\"url\":\"https://pioneersupplync.com/\",\"telephone\":\"+1-828-452-1197\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"970 Brown Ave\",\"addressLocality\":\"Waynesville\",\"addressRegion\":\"NC\",\"postalCode\":\"28786\",\"addressCountry\":\"US\"},\"areaServed\":[\"Haywood County, NC\",\"Western North Carolina\"],\"openingHoursSpecification\":[{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\"],\"opens\":\"08:00\",\"closes\":\"17:00\"},{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":\"Saturday\",\"opens\":\"10:00\",\"closes\":\"14:00\"}],\"sameAs\":[\"https://www.facebook.com/profile.php?id=100055086835916\",\"https://www.facebook.com/Pioneer-Supply-57298611850\",\"https://www.instagram.com/pioneersupply/\",\"https://www.tiktok.com/@pioneersupply\"],\"award\":[\"Best of Haywood 2026: No. 1 Apparel (Men's)\",\"Best of Haywood 2026: No. 2 Apparel (Women's)\",\"Best of Haywood 2026: No. 3 Boutique\"]}</script>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://pioneersupplync.com/#website\",\"url\":\"https://pioneersupplync.com/\",\"name\":\"Pioneer Supply\",\"publisher\":{\"@id\":\"https://pioneersupplync.com/#store\"}}</script>"
+   }
+  ]
+ },
+ "layout": {
+  "templateId": "drmFm0__H",
+  "announcement": [
+   {
+    "t": "cms-list",
+    "collection": "Announcements",
+    "limit": 1,
+    "offset": null,
+    "filter": [
+     {
+      "field": "Active",
+      "transforms": [
+       {
+        "name": "equals",
+        "value": true
+       }
+      ]
+     }
+    ],
+    "filtersOperator": "and",
+    "sorting": null,
+    "template": [
+     {
+      "t": "text",
+      "tag": "p",
+      "text": "{{Text}}",
+      "bind": "Text"
+     },
+     {
+      "t": "button",
+      "label": "{{Link label}}",
+      "href": "{{Link}}"
+     },
+     {
+      "t": "embed",
+      "html": "<svg viewBox=\"0 0 10 10\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M1 1l8 8M9 1L1 9\" stroke=\"#F3F3F1\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>",
+      "name": null
+     }
+    ]
+   }
+  ],
+  "nav": {
+   "componentId": "qKY4DfD1C",
+   "variants": [
+    {
+     "id": "xPjKROnEi",
+     "name": "Desktop"
+    },
+    {
+     "id": "Q4JBeoYn0",
+     "name": "Phone Closed"
+    },
+    {
+     "id": "wqvJ1OmVs",
+     "name": "Phone Open"
+    }
+   ],
+   "links": [
+    {
+     "label": "Home (logo)",
+     "href": "/"
+    },
+    {
+     "label": "The Yard",
+     "href": "/yard"
+    },
+    {
+     "label": "The Store",
+     "href": "/store"
+    },
+    {
+     "label": "About",
+     "href": "/our-story"
+    },
+    {
+     "label": "Visit",
+     "href": "/visit"
+    }
+   ],
+   "cta": [
+    {
+     "label": "Call (828) 452‑1197",
+     "href": "tel:+18284521197"
+    }
+   ],
+   "blocks": [
+    {
+     "t": "image",
+     "src": "https://framerusercontent.com/images/Jm3hptULZEjJpeVL9Hw4WBc.png",
+     "alt": "Pioneer Supply"
+    },
+    {
+     "t": "button",
+     "label": null,
+     "href": "/",
+     "card": true
+    },
+    {
+     "t": "button",
+     "label": "The Yard",
+     "href": "/yard"
+    },
+    {
+     "t": "button",
+     "label": "The Store",
+     "href": "/store"
+    },
+    {
+     "t": "button",
+     "label": "About",
+     "href": "/our-story"
+    },
+    {
+     "t": "button",
+     "label": "Visit",
+     "href": "/visit"
+    },
+    {
+     "t": "button",
+     "label": "Call (828) 452‑1197",
+     "href": "tel:+18284521197"
+    }
+   ],
+   "islandWrap": [
+    {
+     "t": "component",
+     "component": "Navigation",
+     "props": {}
+    }
+   ]
+  },
+  "footer": [
+   {
+    "t": "image",
+    "src": "https://framerusercontent.com/images/Jm3hptULZEjJpeVL9Hw4WBc.png",
+    "alt": "Pioneer Supply"
+   },
+   {
+    "t": "button",
+    "label": "Pioneer Supply logo",
+    "href": "/",
+    "card": true
+   },
+   {
+    "t": "text",
+    "tag": "p",
+    "text": "Seed, supply, workwear and boutique. Family owned in Waynesville since 1979."
+   },
+   {
+    "t": "code",
+    "component": "OpenNowHours",
+    "props": {
+     "weekdayOpen": "08:00",
+     "weekdayClose": "17:00",
+     "saturdayOpenDay": true,
+     "saturdayOpen": "10:00",
+     "saturdayClose": "14:00",
+     "note": "Closed on major holidays. Holiday hours post in the banner up top.",
+     "dark": true,
+     "compact": true
+    }
+   },
+   {
+    "t": "text",
+    "tag": "p",
+    "text": "The Yard"
+   },
+   {
+    "t": "button",
+    "label": "Grass seed",
+    "href": "/yard/:slug",
+    "style": "text"
+   },
+   {
+    "t": "button",
+    "label": "Erosion control",
+    "href": "/yard/:slug",
+    "style": "text"
+   },
+   {
+    "t": "button",
+    "label": "Hydroseeding",
+    "href": "/yard/:slug",
+    "style": "text"
+   },
+   {
+    "t": "button",
+    "label": "Culvert and pipe",
+    "href": "/yard/:slug",
+    "style": "text"
+   },
+   {
+    "t": "button",
+    "label": "Septic",
+    "href": "/yard/:slug",
+    "style": "text"
+   },
+   {
+    "t": "button",
+    "label": "Pro Desk",
+    "href": "/pro",
+    "style": "text"
+   },
+   {
+    "t": "button",
+    "label": "Seed calculator",
+    "href": "/tools/grass-seed-calculator",
+    "style": "text"
+   },
+   {
+    "t": "text",
+    "tag": "p",
+    "text": "The Store"
+   },
+   {
+    "t": "button",
+    "label": "Workwear",
+    "href": "/store/:slug",
+    "style": "text"
+   },
+   {
+    "t": "button",
+    "label": "Boots",
+    "href": "/store/:slug",
+    "style": "text"
+   },
+   {
+    "t": "button",
+    "label": "Boutique",
+    "href": "/store/:slug",
+    "style": "text"
+   },
+   {
+    "t": "button",
+    "label": "Kids",
+    "href": "/store/:slug",
+    "style": "text"
+   },
+   {
+    "t": "button",
+    "label": "Brands",
+    "href": "/brands",
+    "style": "text"
+   },
+   {
+    "t": "button",
+    "label": "Uniforms and embroidery",
+    "href": "/uniforms-and-embroidery",
+    "style": "text"
+   },
+   {
+    "t": "text",
+    "tag": "p",
+    "text": "Pioneer"
+   },
+   {
+    "t": "button",
+    "label": "Our story",
+    "href": "/our-story",
+    "style": "text"
+   },
+   {
+    "t": "button",
+    "label": "News",
+    "href": "/news",
+    "style": "text"
+   },
+   {
+    "t": "button",
+    "label": "Sales and events",
+    "href": "/sales-and-events",
+    "style": "text"
+   },
+   {
+    "t": "button",
+    "label": "Guides",
+    "href": "/guides",
+    "style": "text"
+   },
+   {
+    "t": "button",
+    "label": "Reviews and awards",
+    "href": "/reviews",
+    "style": "text"
+   },
+   {
+    "t": "button",
+    "label": "Visit",
+    "href": "/visit",
+    "style": "text"
+   },
+   {
+    "t": "button",
+    "label": "Contact",
+    "href": "/contact",
+    "style": "text"
+   },
+   {
+    "t": "text",
+    "tag": "p",
+    "text": "© 2026 Pioneer Supply · 970 Brown Ave, Waynesville, NC 28786 · (828) 452-1197"
+   },
+   {
+    "t": "button",
+    "label": "Instagram",
+    "href": "https://www.instagram.com/pioneersupply/"
+   },
+   {
+    "t": "button",
+    "label": "TikTok",
+    "href": "https://www.tiktok.com/@pioneersupply"
+   },
+   {
+    "t": "button",
+    "label": "Facebook",
+    "href": "https://www.facebook.com/profile.php?id=100055086835916"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "path": "/",
+   "pageId": "augiA20Il",
+   "desktopBreakpointId": "WQLkyLRf1",
+   "draft": false,
+   "layoutTemplate": null,
+   "metadata": {
+    "title": "Pioneer Supply | Seed, Supply and Carhartt in Waynesville NC",
+    "description": "Family owned since 1979. Grass seed, erosion control, culvert pipe, septic, Carhartt, Ariat and a Best of Haywood boutique at 970 Brown Ave, Waynesville NC.",
+    "socialImage": null
+   },
+   "background": "#141110",
+   "sections": [
+    {
+     "frameId": "zznJVC6fj",
+     "name": "Culvert Hero",
+     "htmlTag": null,
+     "background": null,
+     "blocks": [
+      {
+       "t": "code",
+       "component": "CulvertPushThrough",
+       "props": {
+        "logo": "https://framerusercontent.com/images/Jm3hptULZEjJpeVL9Hw4WBc.png",
+        "culvertImage": "https://framerusercontent.com/images/iDKvVrgL9G3tBnimwcSrKP7uE.jpg",
+        "yardImage": "https://framerusercontent.com/images/474Hn63BW57bAZIGa7ale1T5A.jpg",
+        "kicker": "WAYNESVILLE, NORTH CAROLINA · SINCE 1979",
+        "headline": "Everything for the work and the weekend.",
+        "subline": "Seed, erosion control, pipe and septic out in the yard. Carhartt, Ariat and a Best of Haywood boutique up front.",
+        "endHeadline": "Two stores under one roof.",
+        "endSubline": "Contractors load up out back. Everybody else shops up front. Same family behind the counter for 47 years.",
+        "yardLink": "/yard",
+        "storeLink": "/store",
+        "hours": "Mon to Fri 8 to 5 · Sat 10 to 2\n970 Brown Ave, Waynesville",
+        "story": false
+       }
+      }
+     ]
+    },
+    {
+     "frameId": "bM1A5wT3z",
+     "name": "Call band",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Come see us on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "970 Brown Ave, Waynesville. Monday to Friday 8 to 5, Saturday 10 to 2."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    },
+    {
+     "frameId": "cTXEejhlO",
+     "name": "Two Doors",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Pick a door."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "The yard serves contractors and farms. The store serves everybody else. You can grab a pallet of seed and a new pair of boots on the same trip."
+      },
+      {
+       "t": "image",
+       "src": "https://framerusercontent.com/images/474Hn63BW57bAZIGa7ale1T5A.jpg",
+       "alt": "Stacked black HDPE pipe on a flatbed in the Pioneer Supply yard with the mountains behind"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "The Yard"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Grass seed by the bag or the pallet, silt fence, straw blanket, Lane pipe and culvert, Infiltrator septic and Bowie hydroseeders."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Seed · Erosion control · Hydroseeding · Pipe · Septic · Feed"
+      },
+      {
+       "t": "button",
+       "label": "See what’s in the yard",
+       "href": "/yard"
+      },
+      {
+       "t": "image",
+       "src": "https://framerusercontent.com/images/znuPG5etZ4E3oihZLqtlemnur0.jpg",
+       "alt": "The boutique floor at Pioneer Supply with dresses, tops and western decor"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "The Store"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Carhartt, Ariat, Local Boy and boots up front. Through the arch, a boutique Haywood County voted one of its best."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Workwear · Boots · Boutique · Kids · Gifts"
+      },
+      {
+       "t": "button",
+       "label": "Walk the store",
+       "href": "/store"
+      }
+     ]
+    },
+    {
+     "frameId": "imEXBQCPB",
+     "name": "The Yard",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "The Yard"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "What contractors pick up here."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "In stock on Brown Ave, priced for the trade. Special orders go out every Friday and land in a few days."
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Grass seed"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Lawn, pasture, slope and food plot mixes that grow at mountain elevations. Bags or pallets."
+      },
+      {
+       "t": "button",
+       "label": "Grass seed",
+       "href": "/yard/:slug",
+       "card": true
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Erosion control"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Silt fence, straw and coconut blanket, wattles and stakes. We supplied the silt fence for the Asheville airport runway job."
+      },
+      {
+       "t": "button",
+       "label": "Erosion control",
+       "href": "/yard/:slug",
+       "card": true
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Hydroseeding"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Bowie hydroseeders plus the mulch, tackifier and seed that go in the tank."
+      },
+      {
+       "t": "button",
+       "label": "Hydroseeding",
+       "href": "/yard/:slug",
+       "card": true
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Pipe and culvert"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Lane metal and plastic culvert, corrugated and flex drainage pipe, PVC and fittings."
+      },
+      {
+       "t": "button",
+       "label": "Pipe and culvert",
+       "href": "/yard/:slug",
+       "card": true
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Septic"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Infiltrator chambers and the parts to set them."
+      },
+      {
+       "t": "button",
+       "label": "Septic",
+       "href": "/yard/:slug",
+       "card": true
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Lime, fertilizer and feed"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Pelletized lime, starter fertilizer, horse feed, bird seed and farm supplies."
+      },
+      {
+       "t": "button",
+       "label": "Lime, fertilizer and feed",
+       "href": "/yard/:slug",
+       "card": true
+      }
+     ]
+    },
+    {
+     "frameId": "kDen1AUjc",
+     "name": "The Store",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "image",
+       "src": "https://framerusercontent.com/images/pfmPwzuSkgIzRYgQ9Cr53a4xArk.jpg",
+       "alt": "The Carhartt wall at Pioneer Supply, cubbies stacked with folded work pants and shirts"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "The Store"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Your logo, stitched right here in Waynesville."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Pick the Carhartt, Ariat or work shirts your crew already wears and we embroider your logo in house. Custom uniforms, contractor accounts and delivery for local jobs."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Carhartt"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Ariat"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Local Boy"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Simply Southern"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Judy Blue"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Risen"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Life is Good"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Heybo"
+      }
+     ]
+    },
+    {
+     "frameId": "KFa7KdCBN",
+     "name": "Proof",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Haywood County voted. Twice."
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "No. 1"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Men’s apparel, Best of Haywood 2026"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "No. 2"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Women’s apparel, Best of Haywood 2026"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "No. 3"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Boutique, Best of Haywood 2026"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "No. 2"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Farm supply and feed store, Best of Haywood 2025"
+      }
+     ]
+    },
+    {
+     "frameId": "KrsoabDiK",
+     "name": "About",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "About"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Pam and Jr started with grass seed and a hydroseeder in 1979."
+      },
+      {
+       "t": "image",
+       "src": "https://framerusercontent.com/images/iDKvVrgL9G3tBnimwcSrKP7uE.jpg",
+       "alt": "Jr in the culvert at Pioneer Supply, Waynesville NC"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Jr Frisbee, standing in a Lane culvert out in the yard. He can tell you what seed and fertilizer to put on any dirt in Haywood County."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "The store grew up near the end of Plott Creek and moved to 970 Brown Ave around 2017. The yard still runs the way it always has: ask Jr what to put on your dirt and he’ll tell you."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Up front, Pam and Misty built a store Haywood County keeps voting for, with Carhartt and Ariat on one side and a boutique through the arch. Still family. Still first names."
+      }
+     ]
+    },
+    {
+     "frameId": "WAAyb7ZR9",
+     "name": "News",
+     "htmlTag": "section",
+     "background": "#EAE7E1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "What’s new"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "This week on Brown Ave."
+      },
+      {
+       "t": "button",
+       "label": "All news",
+       "href": "/news"
+      },
+      {
+       "t": "cms-list",
+       "collection": "News",
+       "limit": 3,
+       "offset": null,
+       "filter": null,
+       "filtersOperator": null,
+       "sorting": [
+        {
+         "field": "Date",
+         "direction": "desc"
+        }
+       ],
+       "template": [
+        {
+         "t": "image",
+         "src": "{{Cover}}",
+         "alt": ""
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Category}}",
+         "bind": "Category"
+        },
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Title}}",
+         "bind": "Title"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Summary}}",
+         "bind": "Summary"
+        },
+        {
+         "t": "button",
+         "label": "{{Category}} {{Title}} {{Summary}}",
+         "href": "/news/:slug",
+         "card": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "hisChIPxH",
+     "name": "Social",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Straight from the store"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Follow along @pioneersupply."
+      },
+      {
+       "t": "code",
+       "component": "SocialWheel",
+       "props": {
+        "beholdFeedUrl": "",
+        "instagramUrl": "https://www.instagram.com/pioneersupply/",
+        "tiktokUrl": "https://www.tiktok.com/@pioneersupply",
+        "facebookUrl": "https://www.facebook.com/profile.php?id=100055086835916",
+        "posts": [
+         {
+          "network": "TikTok",
+          "image": "https://framerusercontent.com/images/mEiaTJ24A8mrQIcxK0DNuE9Xhvs.jpg",
+          "caption": "The dress everyone tries on but never buys",
+          "meta": "21.7K views",
+          "link": "https://www.tiktok.com/@pioneersupply/video/7696939969033604365"
+         },
+         {
+          "network": "TikTok",
+          "image": "https://framerusercontent.com/images/ZSwrW8e17PTCyLa3qdDUuCZVLo.jpg",
+          "caption": "Favorite place in WNC",
+          "meta": "5.5K views",
+          "link": "https://www.tiktok.com/@pioneersupply/video/7703697387398630670"
+         },
+         {
+          "network": "TikTok",
+          "image": "https://framerusercontent.com/images/RTdRCFYHKw0iCDlAeCBa9kqBwcs.jpg",
+          "caption": "Denim for days",
+          "meta": "4K views",
+          "link": "https://www.tiktok.com/@pioneersupply/video/7704399067685637389"
+         },
+         {
+          "network": "TikTok",
+          "image": "https://framerusercontent.com/images/JlA9YwTkwuqxdQ6zYElLlSMK28.jpg",
+          "caption": "New arrivals try on",
+          "meta": "3.7K views",
+          "link": "https://www.tiktok.com/@pioneersupply/video/7709928687897971981"
+         },
+         {
+          "network": "TikTok",
+          "image": "https://framerusercontent.com/images/QoG2jR4OVpYcRVoJIUEzQUB1mjc.jpg",
+          "caption": "Fall jewelry is in",
+          "meta": "3.5K views",
+          "link": "https://www.tiktok.com/@pioneersupply/video/7701752749423070478"
+         },
+         {
+          "network": "Instagram",
+          "image": "https://framerusercontent.com/images/hWD3Hj4Ef5LOLiuxVGVFhURw.jpg",
+          "caption": "Pink Carhartt overalls are back",
+          "meta": "Oct 18",
+          "link": "https://www.instagram.com/p/Depr3RBJMNG/"
+         },
+         {
+          "network": "Instagram",
+          "image": "https://framerusercontent.com/images/JzAGSUp4cXzGccmgCfGRpp4TBtk.jpg",
+          "caption": "New arrivals in the boutique",
+          "meta": "Oct 12",
+          "link": "https://www.instagram.com/p/DeaZMoWJNy0/"
+         },
+         {
+          "network": "Instagram",
+          "image": "https://framerusercontent.com/images/75XGARAoUcuXUBI91tteV47GYp8.jpg",
+          "caption": "Small Business Saturday on Brown Ave",
+          "meta": "Nov 24",
+          "link": "https://www.instagram.com/p/DgIpTe7hmSW/"
+         },
+         {
+          "network": "Instagram",
+          "image": "https://framerusercontent.com/images/kBB5Z16TOPKWQ7FC8mUy4S2YWk.jpg",
+          "caption": "Pretty Little Trucker hat bar",
+          "meta": "Nov 23",
+          "link": "https://www.instagram.com/p/DgHC0byOL8I/"
+         },
+         {
+          "network": "Instagram",
+          "image": "https://framerusercontent.com/images/a25UP0wiZkBNWEqiXALoWj1gxqA.jpg",
+          "caption": "Halloween giveaway",
+          "meta": "Oct 30",
+          "link": "https://www.instagram.com/p/DfI-AtTNLSq/"
+         },
+         {
+          "network": "Instagram",
+          "image": "https://framerusercontent.com/images/Khvrm9gbMSKcg95VypAKvfB57k.jpg",
+          "caption": "Local Boy for the little ones",
+          "meta": "Aug 18",
+          "link": "https://www.instagram.com/p/DcNIVbYDBqE/"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "frameId": "slASi6sTQ",
+     "name": "Visit",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "image",
+       "src": "https://framerusercontent.com/images/2vULwQMAWbxGieBKYwSkFTaVqs.jpg",
+       "alt": "Pioneer Supply’s black monster truck parked on Brown Ave with flowers spilling out of the bed and the Pioneer logo on the door"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Look for the monster truck on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "970 Brown Ave, Waynesville, NC 28786"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Hours"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Monday to Friday, 8 to 5"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Saturday, 10 to 2"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Closed Sunday"
+      },
+      {
+       "t": "button",
+       "label": "(828) 452‑1197",
+       "href": "tel:+18284521197",
+       "style": "text"
+      }
+     ]
+    },
+    {
+     "frameId": "vESDGzuek",
+     "name": "Map",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "code",
+       "component": "StoreMap",
+       "props": {
+        "query": "Pioneer Supply, 970 Brown Ave, Waynesville, NC 28786",
+        "title": "Map to Pioneer Supply, 970 Brown Ave, Waynesville NC",
+        "radius": 24
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/yard/:slug",
+   "pageId": "rey2tvrW1",
+   "desktopBreakpointId": "OBURc2aji",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "cmsTemplate": "Yard Lines",
+   "metadata": {
+    "title": "{{SEO title}}",
+    "description": "{{SEO description}}",
+    "socialImage": "{{Photo}}"
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "xqj7nYH0K",
+     "name": "Hero",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "button",
+       "label": "The Yard",
+       "href": "/yard",
+       "style": "text"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "/"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{Short line}}",
+       "bind": "Short line"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "{{Name}}",
+       "bind": "Name"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{Answer first}}",
+       "bind": "Answer first"
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Hours and directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "image",
+       "src": "{{Photo}}",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "frameId": "pj0HsV3hu",
+     "name": "Details",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "What we carry"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{What we carry}}",
+       "bind": "What we carry"
+      },
+      {
+       "t": "code",
+       "component": "OpenNowHours",
+       "props": {
+        "weekdayOpen": "08:00",
+        "weekdayClose": "17:00",
+        "saturdayOpenDay": true,
+        "saturdayOpen": "10:00",
+        "saturdayClose": "14:00",
+        "note": "Closed on major holidays. Holiday hours post in the banner up top.",
+        "dark": true,
+        "compact": true
+       }
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "From the counter"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{Body}}",
+       "bind": "Body",
+       "richtext": true
+      }
+     ]
+    },
+    {
+     "frameId": "e5Bo_ev0F",
+     "name": "Brands",
+     "htmlTag": "section",
+     "background": "#EAE7E1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Brands on the shelf"
+      },
+      {
+       "t": "cms-list",
+       "collection": "Brands",
+       "limit": null,
+       "offset": null,
+       "filter": [
+        {
+         "field": "id",
+         "transforms": [
+          {
+           "name": "isIncludedIn",
+           "value": "{{Brands}}"
+          }
+         ]
+        }
+       ],
+       "filtersOperator": "and",
+       "sorting": null,
+       "template": [
+        {
+         "t": "image",
+         "src": "{{Logo}}",
+         "alt": "",
+         "visibleWhen": "{{Logo|isSet}}"
+        },
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Name}}",
+         "bind": "Name",
+         "visibleWhen": "{{Logo|isSet|negate}}"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{What we carry}}",
+         "bind": "What we carry"
+        },
+        {
+         "t": "button",
+         "label": "{{Name}} {{What we carry}}",
+         "href": "/brands/:slug",
+         "card": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "eUB6BHFIA",
+     "name": "Questions",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Questions we get"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Asked at the counter."
+      },
+      {
+       "t": "cms-list",
+       "collection": "FAQs",
+       "limit": null,
+       "offset": null,
+       "filter": [
+        {
+         "field": "Topic slug",
+         "transforms": [
+          {
+           "name": "equals",
+           "value": "{{Slug}}"
+          }
+         ]
+        }
+       ],
+       "filtersOperator": "and",
+       "sorting": null,
+       "template": [
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Question}}",
+         "bind": "Question"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Answer}}",
+         "bind": "Answer"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "trFflNakY",
+     "name": "More lines",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "More from the yard"
+      },
+      {
+       "t": "cms-list",
+       "collection": "Yard Lines",
+       "limit": null,
+       "offset": null,
+       "filter": null,
+       "filtersOperator": null,
+       "sorting": [
+        {
+         "field": "Order",
+         "direction": "asc"
+        }
+       ],
+       "template": [
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Name}}",
+         "bind": "Name"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Short line}}",
+         "bind": "Short line"
+        },
+        {
+         "t": "button",
+         "label": "{{Name}} {{Short line}}",
+         "href": "/yard/:slug",
+         "card": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "lXPiANPaK",
+     "name": "Call band",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Come see us on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "970 Brown Ave, Waynesville. Monday to Friday 8 to 5, Saturday 10 to 2."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    },
+    {
+     "frameId": "NlpaU7lwo",
+     "name": null,
+     "htmlTag": null,
+     "background": null,
+     "blocks": [
+      {
+       "t": "code",
+       "component": "SchemaJsonLd",
+       "props": {
+        "kind": "Service",
+        "name": "{{Name}}",
+        "description": "{{Answer first}}",
+        "path": "/yard/grass-seed",
+        "section": "The Yard",
+        "sectionPath": "/yard",
+        "image": "{{Photo}}",
+        "date": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/store/:slug",
+   "pageId": "dB1hNO7re",
+   "desktopBreakpointId": "R4MDZhav7",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "cmsTemplate": "Store Lines",
+   "metadata": {
+    "title": "{{SEO title}}",
+    "description": "{{SEO description}}",
+    "socialImage": "{{Photo}}"
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "N6fms0k52",
+     "name": "Hero",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "button",
+       "label": "The Store",
+       "href": "/store",
+       "style": "text"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "/"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{Short line}}",
+       "bind": "Short line"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "{{Name}}",
+       "bind": "Name"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{Answer first}}",
+       "bind": "Answer first"
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Hours and directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "image",
+       "src": "{{Photo}}",
+       "alt": ""
+      }
+     ]
+    },
+    {
+     "frameId": "gW7NFZSH0",
+     "name": "Details",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "What we carry"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{What we carry}}",
+       "bind": "What we carry"
+      },
+      {
+       "t": "code",
+       "component": "OpenNowHours",
+       "props": {
+        "weekdayOpen": "08:00",
+        "weekdayClose": "17:00",
+        "saturdayOpenDay": true,
+        "saturdayOpen": "10:00",
+        "saturdayClose": "14:00",
+        "note": "Closed on major holidays. Holiday hours post in the banner up top.",
+        "dark": true,
+        "compact": true
+       }
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "From the counter"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{Body}}",
+       "bind": "Body",
+       "richtext": true
+      }
+     ]
+    },
+    {
+     "frameId": "Xu0dJI2HE",
+     "name": "Brands",
+     "htmlTag": "section",
+     "background": "#EAE7E1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Brands on the shelf"
+      },
+      {
+       "t": "cms-list",
+       "collection": "Brands",
+       "limit": null,
+       "offset": null,
+       "filter": [
+        {
+         "field": "id",
+         "transforms": [
+          {
+           "name": "isIncludedIn",
+           "value": "{{Brands}}"
+          }
+         ]
+        }
+       ],
+       "filtersOperator": "and",
+       "sorting": null,
+       "template": [
+        {
+         "t": "image",
+         "src": "{{Logo}}",
+         "alt": "",
+         "visibleWhen": "{{Logo|isSet}}"
+        },
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Name}}",
+         "bind": "Name",
+         "visibleWhen": "{{Logo|isSet|negate}}"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{What we carry}}",
+         "bind": "What we carry"
+        },
+        {
+         "t": "button",
+         "label": "{{Name}} {{What we carry}}",
+         "href": "/brands/:slug",
+         "card": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "x6ELE4nEq",
+     "name": "Questions",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Questions we get"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Asked at the counter."
+      },
+      {
+       "t": "cms-list",
+       "collection": "FAQs",
+       "limit": null,
+       "offset": null,
+       "filter": [
+        {
+         "field": "Topic slug",
+         "transforms": [
+          {
+           "name": "equals",
+           "value": "{{Slug}}"
+          }
+         ]
+        }
+       ],
+       "filtersOperator": "and",
+       "sorting": null,
+       "template": [
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Question}}",
+         "bind": "Question"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Answer}}",
+         "bind": "Answer"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "B_WOA8w3L",
+     "name": "More lines",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "More from the store"
+      },
+      {
+       "t": "cms-list",
+       "collection": "Store Lines",
+       "limit": null,
+       "offset": null,
+       "filter": null,
+       "filtersOperator": null,
+       "sorting": [
+        {
+         "field": "Order",
+         "direction": "asc"
+        }
+       ],
+       "template": [
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Name}}",
+         "bind": "Name"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Short line}}",
+         "bind": "Short line"
+        },
+        {
+         "t": "button",
+         "label": "{{Name}} {{Short line}}",
+         "href": "/store/:slug",
+         "card": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "hbUJ9xf3L",
+     "name": "Call band",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Come see us on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "970 Brown Ave, Waynesville. Monday to Friday 8 to 5, Saturday 10 to 2."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    },
+    {
+     "frameId": "shTen2dQ7",
+     "name": null,
+     "htmlTag": null,
+     "background": null,
+     "blocks": [
+      {
+       "t": "code",
+       "component": "SchemaJsonLd",
+       "props": {
+        "kind": "Service",
+        "name": "{{Name}}",
+        "description": "{{Answer first}}",
+        "path": "/yard/grass-seed",
+        "section": "The Store",
+        "sectionPath": "/store",
+        "image": "{{Photo}}",
+        "date": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/yard",
+   "pageId": "QEe1wkNPv",
+   "desktopBreakpointId": "IeRee6oWg",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "metadata": {
+    "title": "The Yard: Seed, Erosion Control and Pipe | Pioneer Supply",
+    "description": "Grass seed, silt fence, hydroseeding supplies, Lane culvert, Infiltrator septic, lime and feed at 970 Brown Ave, Waynesville NC.",
+    "socialImage": "https://framerusercontent.com/images/3Bzs5IZR14S5sS6SEZdrfOcgUYc.jpg"
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "QPPmbFi1V",
+     "name": "Hero",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "The Yard"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "Seed, slope and pipe for the trade."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Hydroseeders, excavators, landscapers and septic installers load up on Brown Ave. If it isn’t on the yard today, it goes on the Friday order."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "See every line",
+       "href": "/yard#lines"
+      },
+      {
+       "t": "image",
+       "src": "https://framerusercontent.com/images/3Bzs5IZR14S5sS6SEZdrfOcgUYc.jpg",
+       "alt": "Lane HDPE pipe stacked on a flatbed in the Pioneer Supply yard"
+      }
+     ]
+    },
+    {
+     "frameId": "jZbHaD1Yb",
+     "name": "Hillside",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "How a mountain lot gets built"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Scroll the hillside."
+      },
+      {
+       "t": "code",
+       "component": "HillsideCrossSection",
+       "props": {}
+      }
+     ]
+    },
+    {
+     "frameId": "RMIXrIIyR",
+     "name": "Lines",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Every yard line"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Pick what you’re loading."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Each line lists what we stock today. Anything else goes on the Friday order and lands in a few days."
+      },
+      {
+       "t": "cms-list",
+       "collection": "Yard Lines",
+       "limit": null,
+       "offset": null,
+       "filter": null,
+       "filtersOperator": null,
+       "sorting": [
+        {
+         "field": "Order",
+         "direction": "asc"
+        }
+       ],
+       "template": [
+        {
+         "t": "image",
+         "src": "{{Photo}}",
+         "alt": ""
+        },
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Name}}",
+         "bind": "Name"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Short line}}",
+         "bind": "Short line"
+        },
+        {
+         "t": "button",
+         "label": "{{Name}} {{Short line}}",
+         "href": "/yard/:slug",
+         "card": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "x0frRG2iJ",
+     "name": "Proof",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "2016"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Silt fence and erosion control for the Asheville Regional Airport runway project came from this yard."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Stormwater Solutions, July 2017"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "No. 2"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Farm Supply and Feed, Best of Haywood 2025."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "The Mountaineer"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "1979"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Jr and Pam Frisbee started with grass seed and a hydroseeder."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Same family today"
+      }
+     ]
+    },
+    {
+     "frameId": "QjA8pr8Oc",
+     "name": "Yard brands",
+     "htmlTag": "section",
+     "background": "#EAE7E1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Dealer for the names contractors ask for."
+      },
+      {
+       "t": "cms-list",
+       "collection": "Brands",
+       "limit": null,
+       "offset": null,
+       "filter": [
+        {
+         "field": "Side",
+         "transforms": [
+          {
+           "name": "equals",
+           "value": "Yard"
+          }
+         ]
+        }
+       ],
+       "filtersOperator": "and",
+       "sorting": [
+        {
+         "field": "Order",
+         "direction": "asc"
+        }
+       ],
+       "template": [
+        {
+         "t": "image",
+         "src": "{{Logo}}",
+         "alt": "",
+         "visibleWhen": "{{Logo|isSet}}"
+        },
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Name}}",
+         "bind": "Name",
+         "visibleWhen": "{{Logo|isSet|negate}}"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{What we carry}}",
+         "bind": "What we carry"
+        },
+        {
+         "t": "button",
+         "label": "{{Name}} {{What we carry}}",
+         "href": "/brands/:slug",
+         "card": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "SuJ1vJ5hM",
+     "name": "Call band",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Come see us on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Pull around back at 970 Brown Ave. Monday to Friday 8 to 5, Saturday 10 to 2."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/store",
+   "pageId": "MsK0cWZAt",
+   "desktopBreakpointId": "lrk7aFbhO",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "metadata": {
+    "title": "Carhartt, Boots and Boutique in Waynesville | Pioneer Supply",
+    "description": "One of the largest Carhartt dealers in WNC, Ariat boots and a Best of Haywood boutique at 970 Brown Ave, Waynesville NC.",
+    "socialImage": "https://framerusercontent.com/images/qp6n9U8hbCu08ZvcnjwHPXxULoY.jpg"
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "QnNBn7gqc",
+     "name": "Hero",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "The Store"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "Carhartt on the wall. A boutique through the arch."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Workwear and boots up front, the women’s boutique past the bear. Haywood County voted it No. 1 Men’s Apparel in 2025 and 2026."
+      },
+      {
+       "t": "button",
+       "label": "Shop the lines",
+       "href": "/store#lines"
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "image",
+       "src": "https://framerusercontent.com/images/RwPpV8oFUo6YU4EYdpkYZdjuzw.jpg",
+       "alt": "The Pioneer Supply boutique floor under knotty pine and taxidermy"
+      }
+     ]
+    },
+    {
+     "frameId": "gMvO7k5U6",
+     "name": "Lines",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "In the store"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Workwear, boots, boutique, kids."
+      },
+      {
+       "t": "cms-list",
+       "collection": "Store Lines",
+       "limit": null,
+       "offset": null,
+       "filter": null,
+       "filtersOperator": null,
+       "sorting": [
+        {
+         "field": "Order",
+         "direction": "asc"
+        }
+       ],
+       "template": [
+        {
+         "t": "image",
+         "src": "{{Photo}}",
+         "alt": ""
+        },
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Name}}",
+         "bind": "Name"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Short line}}",
+         "bind": "Short line"
+        },
+        {
+         "t": "button",
+         "label": "{{Name}} {{Short line}}",
+         "href": "/store/:slug",
+         "card": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "IQ4AduFFN",
+     "name": "Store brands",
+     "htmlTag": "section",
+     "background": "#EAE7E1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "On the shelves today."
+      },
+      {
+       "t": "cms-list",
+       "collection": "Brands",
+       "limit": null,
+       "offset": null,
+       "filter": [
+        {
+         "field": "Side",
+         "transforms": [
+          {
+           "name": "equals",
+           "value": "Store"
+          }
+         ]
+        }
+       ],
+       "filtersOperator": "and",
+       "sorting": [
+        {
+         "field": "Order",
+         "direction": "asc"
+        }
+       ],
+       "template": [
+        {
+         "t": "image",
+         "src": "{{Logo}}",
+         "alt": "",
+         "visibleWhen": "{{Logo|isSet}}"
+        },
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Name}}",
+         "bind": "Name",
+         "visibleWhen": "{{Logo|isSet|negate}}"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{What we carry}}",
+         "bind": "What we carry"
+        },
+        {
+         "t": "button",
+         "label": "{{Name}} {{What we carry}}",
+         "href": "/brands/:slug",
+         "card": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "GSB7XfC6W",
+     "name": "Uniforms",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Uniforms and embroidery"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Your logo, stitched right here in Waynesville."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Pick the Carhartt, Ariat or work shirts your crew already wears and we embroider your logo. FR workwear by order."
+      },
+      {
+       "t": "code",
+       "component": "StitchPreview",
+       "props": {
+        "text": "YOUR CREW"
+       }
+      }
+     ]
+    },
+    {
+     "frameId": "TiJDWYqhO",
+     "name": "Call band",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Come see us on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "970 Brown Ave, Waynesville. Monday to Friday 8 to 5, Saturday 10 to 2."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/brands",
+   "pageId": "JdXkmDnwJ",
+   "desktopBreakpointId": "ndjkhtOG5",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "metadata": {
+    "title": "Brands: Carhartt, Ariat, Lane, Infiltrator | Pioneer Supply",
+    "description": "Every brand Pioneer Supply stocks in Waynesville NC, from Carhartt and Ariat to Lane pipe, Infiltrator septic and Bowie hydroseeders.",
+    "socialImage": null
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "E0ae1668g",
+     "name": "Hero",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Brands"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "The names on our shelves."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Workwear, boots and boutique brands up front. Pipe, septic and hydroseeding brands out in the yard. Only what we stock today."
+      }
+     ]
+    },
+    {
+     "frameId": "HjZzJK1sA",
+     "name": "Store brands",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "The Store"
+      },
+      {
+       "t": "cms-list",
+       "collection": "Brands",
+       "limit": null,
+       "offset": null,
+       "filter": [
+        {
+         "field": "Side",
+         "transforms": [
+          {
+           "name": "equals",
+           "value": "Store"
+          }
+         ]
+        }
+       ],
+       "filtersOperator": "and",
+       "sorting": [
+        {
+         "field": "Order",
+         "direction": "asc"
+        }
+       ],
+       "template": [
+        {
+         "t": "image",
+         "src": "{{Logo}}",
+         "alt": "",
+         "visibleWhen": "{{Logo|isSet}}"
+        },
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Name}}",
+         "bind": "Name",
+         "visibleWhen": "{{Logo|isSet|negate}}"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{What we carry}}",
+         "bind": "What we carry"
+        },
+        {
+         "t": "button",
+         "label": "{{Name}} {{What we carry}}",
+         "href": "/brands/:slug",
+         "card": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "FiC7zFyu9",
+     "name": "Yard brands",
+     "htmlTag": "section",
+     "background": "#EAE7E1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "The Yard"
+      },
+      {
+       "t": "cms-list",
+       "collection": "Brands",
+       "limit": null,
+       "offset": null,
+       "filter": [
+        {
+         "field": "Side",
+         "transforms": [
+          {
+           "name": "equals",
+           "value": "Yard"
+          }
+         ]
+        }
+       ],
+       "filtersOperator": "and",
+       "sorting": [
+        {
+         "field": "Order",
+         "direction": "asc"
+        }
+       ],
+       "template": [
+        {
+         "t": "image",
+         "src": "{{Logo}}",
+         "alt": "",
+         "visibleWhen": "{{Logo|isSet}}"
+        },
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Name}}",
+         "bind": "Name",
+         "visibleWhen": "{{Logo|isSet|negate}}"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{What we carry}}",
+         "bind": "What we carry"
+        },
+        {
+         "t": "button",
+         "label": "{{Name}} {{What we carry}}",
+         "href": "/brands/:slug",
+         "card": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "RhUIjeXO7",
+     "name": "Call band",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Come see us on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "970 Brown Ave, Waynesville. Monday to Friday 8 to 5, Saturday 10 to 2."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/brands/:slug",
+   "pageId": "B6IbHKZkn",
+   "desktopBreakpointId": "kyTOs37kv",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "cmsTemplate": "Brands",
+   "metadata": {
+    "title": "{{Name}} in Waynesville, NC | Pioneer Supply",
+    "description": "{{About}}",
+    "socialImage": null
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "SksHcBz5D",
+     "name": "Hero",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "button",
+       "label": "Brands",
+       "href": "/brands",
+       "style": "text"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "{{Name}}",
+       "bind": "Name"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{What we carry}}",
+       "bind": "What we carry"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{About}}",
+       "bind": "About"
+      },
+      {
+       "t": "button",
+       "label": "Ask if it’s in stock",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "image",
+       "src": "{{Logo}}",
+       "alt": "",
+       "visibleWhen": "{{Logo|isSet}}"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "{{Name}}",
+       "bind": "Name",
+       "visibleWhen": "{{Logo|isSet|negate}}"
+      }
+     ]
+    },
+    {
+     "frameId": "se8u8mmQ2",
+     "name": "Where to find it",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Where it lives in the store"
+      },
+      {
+       "t": "cms-list",
+       "collection": "Yard Lines",
+       "limit": null,
+       "offset": null,
+       "filter": [
+        {
+         "field": "Brands",
+         "transforms": [
+          {
+           "name": "contains",
+           "value": "{{id}}"
+          }
+         ]
+        }
+       ],
+       "filtersOperator": "and",
+       "sorting": null,
+       "template": [
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Name}}",
+         "bind": "Name"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Short line}}",
+         "bind": "Short line"
+        },
+        {
+         "t": "button",
+         "label": "{{Name}} {{Short line}}",
+         "href": "/yard/:slug",
+         "card": true
+        }
+       ]
+      },
+      {
+       "t": "cms-list",
+       "collection": "Store Lines",
+       "limit": null,
+       "offset": null,
+       "filter": [
+        {
+         "field": "Brands",
+         "transforms": [
+          {
+           "name": "contains",
+           "value": "{{id}}"
+          }
+         ]
+        }
+       ],
+       "filtersOperator": "and",
+       "sorting": null,
+       "template": [
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Name}}",
+         "bind": "Name"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Short line}}",
+         "bind": "Short line"
+        },
+        {
+         "t": "button",
+         "label": "{{Name}} {{Short line}}",
+         "href": "/store/:slug",
+         "card": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "nDGzsZztU",
+     "name": "Call band",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Come see us on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "970 Brown Ave, Waynesville. Monday to Friday 8 to 5, Saturday 10 to 2."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    },
+    {
+     "frameId": "Cn5Mu4TbH",
+     "name": null,
+     "htmlTag": null,
+     "background": null,
+     "blocks": [
+      {
+       "t": "code",
+       "component": "SchemaJsonLd",
+       "props": {
+        "kind": "Brand",
+        "name": "{{Name}}",
+        "description": "{{About}}",
+        "path": "/yard/grass-seed",
+        "section": "Brands",
+        "sectionPath": "/brands",
+        "image": "{{Logo}}",
+        "date": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/news",
+   "pageId": "TogasRLKM",
+   "desktopBreakpointId": "QKL0qpt2Z",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "metadata": {
+    "title": "News, Sales and New Arrivals | Pioneer Supply",
+    "description": "New arrivals, sales, Small Business Saturday and Best of Haywood news from Pioneer Supply on Brown Ave in Waynesville.",
+    "socialImage": null
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "WjHdTSIgF",
+     "name": "Hero",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "News"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "What’s new on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "New arrivals, sales, pop ups and the occasional award. The same posts land on Instagram and TikTok first."
+      }
+     ]
+    },
+    {
+     "frameId": "lrHND43nI",
+     "name": "Posts",
+     "htmlTag": "section",
+     "background": "#EAE7E1",
+     "blocks": [
+      {
+       "t": "cms-list",
+       "collection": "News",
+       "limit": null,
+       "offset": null,
+       "filter": null,
+       "filtersOperator": null,
+       "sorting": [
+        {
+         "field": "Date",
+         "direction": "desc"
+        }
+       ],
+       "template": [
+        {
+         "t": "image",
+         "src": "{{Cover}}",
+         "alt": ""
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Category}}",
+         "bind": "Category"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Date|toDateString}}",
+         "bind": "Date"
+        },
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Title}}",
+         "bind": "Title"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Summary}}",
+         "bind": "Summary"
+        },
+        {
+         "t": "button",
+         "label": "{{Category}} {{Date|toDateString}} {{Title}} {{Summary}}",
+         "href": "/news/:slug",
+         "card": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "vJhwmYk9v",
+     "name": "Social",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Straight from the store"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Latest from @pioneersupply."
+      },
+      {
+       "t": "code",
+       "component": "SocialWheel",
+       "props": {
+        "beholdFeedUrl": "",
+        "instagramUrl": "https://www.instagram.com/pioneersupply/",
+        "tiktokUrl": "https://www.tiktok.com/@pioneersupply",
+        "facebookUrl": "https://www.facebook.com/profile.php?id=100055086835916",
+        "posts": [
+         {
+          "network": "TikTok",
+          "image": "https://framerusercontent.com/images/mEiaTJ24A8mrQIcxK0DNuE9Xhvs.jpg",
+          "caption": "The dress everyone tries on but never buys",
+          "meta": "21.7K views",
+          "link": "https://www.tiktok.com/@pioneersupply/video/7696939969033604365"
+         },
+         {
+          "network": "TikTok",
+          "image": "https://framerusercontent.com/images/ZSwrW8e17PTCyLa3qdDUuCZVLo.jpg",
+          "caption": "Favorite place in WNC",
+          "meta": "5.5K views",
+          "link": "https://www.tiktok.com/@pioneersupply/video/7703697387398630670"
+         },
+         {
+          "network": "TikTok",
+          "image": "https://framerusercontent.com/images/RTdRCFYHKw0iCDlAeCBa9kqBwcs.jpg",
+          "caption": "Denim for days",
+          "meta": "4K views",
+          "link": "https://www.tiktok.com/@pioneersupply/video/7704399067685637389"
+         },
+         {
+          "network": "TikTok",
+          "image": "https://framerusercontent.com/images/JlA9YwTkwuqxdQ6zYElLlSMK28.jpg",
+          "caption": "New arrivals try on",
+          "meta": "3.7K views",
+          "link": "https://www.tiktok.com/@pioneersupply/video/7709928687897971981"
+         },
+         {
+          "network": "TikTok",
+          "image": "https://framerusercontent.com/images/QoG2jR4OVpYcRVoJIUEzQUB1mjc.jpg",
+          "caption": "Fall jewelry is in",
+          "meta": "3.5K views",
+          "link": "https://www.tiktok.com/@pioneersupply/video/7701752749423070478"
+         },
+         {
+          "network": "Instagram",
+          "image": "https://framerusercontent.com/images/hWD3Hj4Ef5LOLiuxVGVFhURw.jpg",
+          "caption": "Pink Carhartt overalls are back",
+          "meta": "Oct 18",
+          "link": "https://www.instagram.com/p/Depr3RBJMNG/"
+         },
+         {
+          "network": "Instagram",
+          "image": "https://framerusercontent.com/images/JzAGSUp4cXzGccmgCfGRpp4TBtk.jpg",
+          "caption": "New arrivals in the boutique",
+          "meta": "Oct 12",
+          "link": "https://www.instagram.com/p/DeaZMoWJNy0/"
+         },
+         {
+          "network": "Instagram",
+          "image": "https://framerusercontent.com/images/75XGARAoUcuXUBI91tteV47GYp8.jpg",
+          "caption": "Small Business Saturday on Brown Ave",
+          "meta": "Nov 24",
+          "link": "https://www.instagram.com/p/DgIpTe7hmSW/"
+         },
+         {
+          "network": "Instagram",
+          "image": "https://framerusercontent.com/images/kBB5Z16TOPKWQ7FC8mUy4S2YWk.jpg",
+          "caption": "Pretty Little Trucker hat bar",
+          "meta": "Nov 23",
+          "link": "https://www.instagram.com/p/DgHC0byOL8I/"
+         },
+         {
+          "network": "Instagram",
+          "image": "https://framerusercontent.com/images/a25UP0wiZkBNWEqiXALoWj1gxqA.jpg",
+          "caption": "Halloween giveaway",
+          "meta": "Oct 30",
+          "link": "https://www.instagram.com/p/DfI-AtTNLSq/"
+         },
+         {
+          "network": "Instagram",
+          "image": "https://framerusercontent.com/images/Khvrm9gbMSKcg95VypAKvfB57k.jpg",
+          "caption": "Local Boy for the little ones",
+          "meta": "Aug 18",
+          "link": "https://www.instagram.com/p/DcNIVbYDBqE/"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "frameId": "LZb89hacZ",
+     "name": "Call band",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Come see us on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "970 Brown Ave, Waynesville. Monday to Friday 8 to 5, Saturday 10 to 2."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/news/:slug",
+   "pageId": "R3kib1ESb",
+   "desktopBreakpointId": "Y25iIMqBt",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "cmsTemplate": "News",
+   "metadata": {
+    "title": "{{Title}} | Pioneer Supply",
+    "description": "{{Summary}}",
+    "socialImage": "{{Cover}}"
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "clHfytmY6",
+     "name": "Hero",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "button",
+       "label": "News",
+       "href": "/news",
+       "style": "text"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{Category}}",
+       "bind": "Category"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{Date|toDateString}}",
+       "bind": "Date"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "{{Title}}",
+       "bind": "Title"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{Summary}}",
+       "bind": "Summary"
+      }
+     ]
+    },
+    {
+     "frameId": "rPYFFHNws",
+     "name": "Article",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "image",
+       "src": "{{Cover}}",
+       "alt": ""
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{Body}}",
+       "bind": "Body",
+       "richtext": true
+      },
+      {
+       "t": "button",
+       "label": "All news",
+       "href": "/news"
+      }
+     ]
+    },
+    {
+     "frameId": "lfGwYnfLM",
+     "name": "Call band",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Come see us on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "970 Brown Ave, Waynesville. Monday to Friday 8 to 5, Saturday 10 to 2."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    },
+    {
+     "frameId": "LFWkWuLel",
+     "name": null,
+     "htmlTag": null,
+     "background": null,
+     "blocks": [
+      {
+       "t": "code",
+       "component": "SchemaJsonLd",
+       "props": {
+        "kind": "Article",
+        "name": "{{Title}}",
+        "description": "{{Summary}}",
+        "path": "/yard/grass-seed",
+        "section": "News",
+        "sectionPath": "/news",
+        "image": "{{Cover}}",
+        "date": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/sales-and-events",
+   "pageId": "eeXWVtOPs",
+   "desktopBreakpointId": "ybTNb4QZD",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "metadata": {
+    "title": "Sales and Events | Pioneer Supply, Waynesville NC",
+    "description": "Boutique sales, Small Business Saturday, pop ups with local makers and special Saturday hours at Pioneer Supply in Waynesville.",
+    "socialImage": null
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "dqKyC4AuX",
+     "name": "Hero",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Sales and events"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "Sale days, pop ups and Saturday hours."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "When we run a sale or bring in local makers, it posts here and in the banner up top."
+      }
+     ]
+    },
+    {
+     "frameId": "wHHNcjLNh",
+     "name": "Posts",
+     "htmlTag": "section",
+     "background": "#EAE7E1",
+     "blocks": [
+      {
+       "t": "cms-list",
+       "collection": "News",
+       "limit": null,
+       "offset": null,
+       "filter": [
+        {
+         "field": "Category",
+         "transforms": [
+          {
+           "name": "equals",
+           "value": "Sales"
+          }
+         ]
+        },
+        {
+         "field": "Category",
+         "transforms": [
+          {
+           "name": "equals",
+           "value": "Events"
+          }
+         ]
+        }
+       ],
+       "filtersOperator": "and",
+       "sorting": [
+        {
+         "field": "Date",
+         "direction": "desc"
+        }
+       ],
+       "template": [
+        {
+         "t": "image",
+         "src": "{{Cover}}",
+         "alt": ""
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Category}}",
+         "bind": "Category"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Date|toDateString}}",
+         "bind": "Date"
+        },
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Title}}",
+         "bind": "Title"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Summary}}",
+         "bind": "Summary"
+        },
+        {
+         "t": "button",
+         "label": "{{Category}} {{Date|toDateString}} {{Title}} {{Summary}}",
+         "href": "/news/:slug",
+         "card": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "nV9jyLjnd",
+     "name": "Call band",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Come see us on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "970 Brown Ave, Waynesville. Monday to Friday 8 to 5, Saturday 10 to 2."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/guides",
+   "pageId": "ptdAeqlqy",
+   "desktopBreakpointId": "G76dP8F85",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "metadata": {
+    "title": "Guides: Seeding, Erosion and Culverts | Pioneer Supply",
+    "description": "Straight answers from the counter: when to plant grass seed in the mountains, hydroseeding vs sod, seed per acre and culvert sizing.",
+    "socialImage": null
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "NoYz1habz",
+     "name": "Hero",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Guides"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "Straight answers from the counter."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "The questions people ask Jr every week, written down. Each one cites where the numbers come from."
+      }
+     ]
+    },
+    {
+     "frameId": "cXxIRA4MF",
+     "name": "Guides",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "cms-list",
+       "collection": "Guides",
+       "limit": null,
+       "offset": null,
+       "filter": null,
+       "filtersOperator": null,
+       "sorting": null,
+       "template": [
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Title}}",
+         "bind": "Title"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Short answer}}",
+         "bind": "Short answer"
+        },
+        {
+         "t": "button",
+         "label": "{{Title}} {{Short answer}}",
+         "href": "/guides/:slug",
+         "card": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "ojKNMZKGY",
+     "name": "Call band",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Come see us on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "970 Brown Ave, Waynesville. Monday to Friday 8 to 5, Saturday 10 to 2."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/guides/:slug",
+   "pageId": "gqG4vCQdw",
+   "desktopBreakpointId": "WRsGxs0Pi",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "cmsTemplate": "Guides",
+   "metadata": {
+    "title": "{{Title}} | Pioneer Supply",
+    "description": "{{Short answer}}",
+    "socialImage": null
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "VuJmXd9U6",
+     "name": "Hero",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "button",
+       "label": "Guides",
+       "href": "/guides",
+       "style": "text"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "{{Title}}",
+       "bind": "Title"
+      }
+     ]
+    },
+    {
+     "frameId": "ck6qMwhzz",
+     "name": "Article",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "The short answer"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{Short answer}}",
+       "bind": "Short answer"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{Body}}",
+       "bind": "Body",
+       "richtext": true
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{Reviewed by|prefix}}",
+       "bind": "Reviewed by"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{Sources|prefix}}",
+       "bind": "Sources"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "{{Updated|toDateString}}",
+       "bind": "Updated"
+      }
+     ]
+    },
+    {
+     "frameId": "eRtr2TNAb",
+     "name": "Call band",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Come see us on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "970 Brown Ave, Waynesville. Monday to Friday 8 to 5, Saturday 10 to 2."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    },
+    {
+     "frameId": "v7z8w9xC4",
+     "name": null,
+     "htmlTag": null,
+     "background": null,
+     "blocks": [
+      {
+       "t": "code",
+       "component": "SchemaJsonLd",
+       "props": {
+        "kind": "Guide",
+        "name": "{{Title}}",
+        "description": "{{Short answer}}",
+        "path": "/yard/grass-seed",
+        "section": "Guides",
+        "sectionPath": "/guides",
+        "date": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/pro",
+   "pageId": "DiFDblBPh",
+   "desktopBreakpointId": "ig1dWCH2H",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "metadata": {
+    "title": "Pro Desk for Contractors | Pioneer Supply, Waynesville NC",
+    "description": "Contractors in Haywood County: bulk pricing, contractor accounts and delivery on seed, silt fence, culvert and septic from Pioneer Supply in Waynesville.",
+    "socialImage": "https://framerusercontent.com/images/3Bzs5IZR14S5sS6SEZdrfOcgUYc.jpg"
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "pePg26kQK",
+     "name": "Hero",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Pro Desk"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "The yard, built for contractors."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Built for hydroseeders, excavators, landscapers and septic installers who can’t wait around. Ask about bulk pricing, set up a contractor account or ask about delivery to the job."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Friday order"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "What isn’t on the yard goes on the Friday order and lands in a few days."
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Accounts and delivery"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Both offered. Terms and delivery area confirmed when you apply."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/uniforms-and-embroidery",
+   "pageId": "C55W4GeBW",
+   "desktopBreakpointId": "av6z51neR",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "metadata": {
+    "title": "Custom Embroidery and Uniforms, Waynesville NC | Pioneer",
+    "description": "Logo embroidery on Carhartt, Ariat and work shirts for Haywood County crews, plus FR workwear by order. Request a quote from Pioneer Supply.",
+    "socialImage": "https://framerusercontent.com/images/RwPpV8oFUo6YU4EYdpkYZdjuzw.jpg"
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "momx0LaUF",
+     "name": "Hero",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Uniforms and embroidery"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "Your logo on the gear your crew already wears."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Pick Carhartt jackets, hoodies, work shirts or hats off the wall and we embroider your company logo. Flame resistant workwear available by order."
+      },
+      {
+       "t": "code",
+       "component": "StitchPreview",
+       "props": {
+        "text": "YOUR CREW"
+       }
+      }
+     ]
+    },
+    {
+     "frameId": "mazAld842",
+     "name": "How it works",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "How it works"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Three steps, one counter."
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "1"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Pick the gear"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Carhartt, Ariat, work shirts and hats from the wall, or FR workwear by order."
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "2"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Send the logo"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Email your logo file and we’ll confirm placement and thread colors with you."
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "3"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Pick it up"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "We call when it’s ready. Minimums and turnaround are confirmed when you order."
+      }
+     ]
+    },
+    {
+     "frameId": "GWOrZrqqe",
+     "name": "Quote",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Get started"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Tell us about the crew."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Call us, stop by with your logo, or send it to us on Facebook."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/tools/grass-seed-calculator",
+   "pageId": "SrcqU3jCH",
+   "desktopBreakpointId": "mGlDp2dT5",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "metadata": {
+    "title": "Grass Seed Calculator: Seed, Lime, Fertilizer | Pioneer",
+    "description": "Free grass seed calculator for NC lawns. Enter your area and get pounds of seed, lime and starter fertilizer from NC State Extension rates.",
+    "socialImage": null
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "La3WHvVWk",
+     "name": "Calculator",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Seed calculator"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "How much grass seed do you need?"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Measure the area, pick what you’re planting, and get pounds of seed, lime and starter fertilizer. A new tall fescue lawn takes 6 pounds of seed per 1,000 square feet."
+      },
+      {
+       "t": "code",
+       "component": "SeedCalculator",
+       "props": {
+        "phone": "(828) 452-1197"
+       }
+      }
+     ]
+    },
+    {
+     "frameId": "mRlz10dQc",
+     "name": "How it works",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Where the numbers come from"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Rates you can check."
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Tall fescue, new lawn"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "6 lb per 1,000 sq ft. NC State Extension, Carolina Lawns, and NCDA&CS Soil Fertility Note 4."
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Overseeding a thin lawn"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "4 lb per 1,000 sq ft. NC State TurfFiles suggests dropping a pound or two for a thin but decent stand."
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Kentucky bluegrass"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "2 lb per 1,000 sq ft. NCDA&CS Soil Fertility Note 4 lists 1.5 to 2."
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "No soil test yet"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "45 lb ground limestone and 20 lb of 10-20-20 per 1,000 sq ft, per NC Cooperative Extension. A soil test from NCDA&CS beats any rule of thumb."
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Pasture, hay and food plots"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Rates depend on the mix. Call (828) 452-1197 and Jr will work it out with you."
+      }
+     ]
+    },
+    {
+     "frameId": "srsWfOqG5",
+     "name": "Call band",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Got your number? Come see us."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Bring it to the counter and we’ll get you the right seed, lime and fertilizer."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/our-story",
+   "pageId": "PThj496Y1",
+   "desktopBreakpointId": "Flship88M",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "metadata": {
+    "title": "Our Story: Family Owned Since 1979 | Pioneer Supply",
+    "description": "Pam and Jr Frisbee started Pioneer in 1979 with grass seed and a hydroseeder. Today it’s a Best of Haywood store on Brown Ave in Waynesville, NC.",
+    "socialImage": "https://framerusercontent.com/images/x3BB1kVRFF2XAoCXCQk27uZZzdc.jpg"
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "kAFmkgddD",
+     "name": "Hero",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Our story"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "A handful of grass seed and a hydroseeder. 1979."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Pam and Jr Frisbee started Pioneer selling seed by the scoop. Forty seven years later it’s still family, still on the counter, still the place Haywood County goes when the job needs doing."
+      },
+      {
+       "t": "image",
+       "src": "https://framerusercontent.com/images/x3BB1kVRFF2XAoCXCQk27uZZzdc.jpg",
+       "alt": "Jr Frisbee standing inside a large culvert pipe in the Pioneer yard"
+      }
+     ]
+    },
+    {
+     "frameId": "pV5k8qDir",
+     "name": "Timeline",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Then to now"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Same family, same counter."
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "1979"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Pam and Jr Frisbee start Pioneer with grass seed and a hydroseeder, selling seed by the scoop."
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Plott Creek"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "The first store sat near the end of Plott Creek, by North Hazelwood Baptist."
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "2016"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Silt fence and erosion control for the Asheville Regional Airport runway project comes from Pioneer’s yard."
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "About 2017"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Pioneer moves to 970 Brown Ave, with the yard out back and the store up front."
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "2023"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Best of Haywood: No. 1 Boutique and No. 1 Men’s Apparel."
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "2025"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Best of Haywood: No. 1 Men’s Apparel, plus No. 2 in Women’s Apparel, Boutique and Farm Supply."
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "2026"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "No. 1 Men’s Apparel again. Pam, Jr and Misty still run the counter."
+      }
+     ]
+    },
+    {
+     "frameId": "VR5KAAZ5k",
+     "name": "Truck",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "image",
+       "src": "https://framerusercontent.com/images/1fXxkBPiWeSa243LH6jdF5Uq9I.jpg",
+       "alt": "Monster truck at Pioneer Supply, Waynesville NC"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Look for the monster truck."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "It’s parked out front on Brown Ave. Kids get candy at the checkout. The bear inside doesn’t bite."
+      }
+     ]
+    },
+    {
+     "frameId": "pRFLYOX2W",
+     "name": "Call band",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Come see us on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "970 Brown Ave, Waynesville. Monday to Friday 8 to 5, Saturday 10 to 2."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/visit",
+   "pageId": "zNYSaUkXV",
+   "desktopBreakpointId": "FreN3vHEJ",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "metadata": {
+    "title": "Hours and Directions, 970 Brown Ave | Pioneer Supply",
+    "description": "Pioneer Supply is open Monday to Friday 8 to 5 and Saturday 10 to 2 at 970 Brown Ave, Waynesville, NC 28786. Call (828) 452-1197.",
+    "socialImage": null
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "vk_iEqy4k",
+     "name": "Hero",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Visit"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "970 Brown Ave, Waynesville."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Yard out back, store up front, monster truck by the road. Pull around back for silt fence and pipe."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Open in Google Maps",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Apple Maps",
+       "href": "https://maps.apple.com/?q=Pioneer+Supply&address=970+Brown+Ave,+Waynesville,+NC+28786"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Hours"
+      },
+      {
+       "t": "code",
+       "component": "OpenNowHours",
+       "props": {
+        "weekdayOpen": "08:00",
+        "weekdayClose": "17:00",
+        "saturdayOpenDay": true,
+        "saturdayOpen": "10:00",
+        "saturdayClose": "14:00",
+        "note": "Closed on major holidays. Holiday hours post in the banner up top.",
+        "dark": true,
+        "compact": false
+       }
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Pioneer Supply · 970 Brown Ave, Waynesville, NC 28786 · (828) 452-1197 · pioneersupply@att.net"
+      }
+     ]
+    },
+    {
+     "frameId": "O9gMfapp9",
+     "name": "Map",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "image",
+       "src": "https://framerusercontent.com/images/7tFU3j6RlC4K0gzBTNAHtNJQU.jpg",
+       "alt": "Storefront at Pioneer Supply, Waynesville NC"
+      },
+      {
+       "t": "button",
+       "label": "Tap for directions to 970 Brown Ave",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "code",
+       "component": "StoreMap",
+       "props": {
+        "query": "Pioneer Supply, 970 Brown Ave, Waynesville, NC 28786",
+        "title": "Map to Pioneer Supply, 970 Brown Ave, Waynesville NC",
+        "radius": 24
+       }
+      }
+     ]
+    },
+    {
+     "frameId": "SfrtOgmI4",
+     "name": "Good to know",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Parking"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Park out front for the store. Pull around back for yard pickups."
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Holidays"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "We close on major holidays. Holiday and special Saturday hours post in the banner at the top of the site."
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Questions first?"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Call (828) 452-1197 and ask before you drive over."
+      }
+     ]
+    },
+    {
+     "frameId": "IeDNSjDhJ",
+     "name": "Call band",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Come see us on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "970 Brown Ave, Waynesville. Monday to Friday 8 to 5, Saturday 10 to 2."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/reviews",
+   "pageId": "Gl67DTZ86",
+   "desktopBreakpointId": "KlcPsAeIt",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "metadata": {
+    "title": "Reviews and Best of Haywood Awards | Pioneer Supply",
+    "description": "4.7 stars from 114 Google reviews and Best of Haywood wins in 2023, 2025 and 2026. What customers say about Pioneer Supply.",
+    "socialImage": null
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "j0TKPfCUB",
+     "name": "Hero",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Reviews and awards"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "Haywood County keeps voting."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "4.7 stars from 114 Google reviews, and Best of Haywood finishes three years running. Here’s the record."
+      }
+     ]
+    },
+    {
+     "frameId": "aQkc4nP24",
+     "name": "Awards",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Best of Haywood, presented by The Mountaineer"
+      },
+      {
+       "t": "cms-list",
+       "collection": "Awards and Press",
+       "limit": null,
+       "offset": null,
+       "filter": [
+        {
+         "field": "Kind",
+         "transforms": [
+          {
+           "name": "equals",
+           "value": "Award"
+          }
+         ]
+        }
+       ],
+       "filtersOperator": "and",
+       "sorting": [
+        {
+         "field": "Year",
+         "direction": "desc"
+        }
+       ],
+       "template": [
+        {
+         "t": "text",
+         "tag": "h2",
+         "text": "{{Rank}}",
+         "bind": "Rank"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Year|toString}}",
+         "bind": "Year"
+        },
+        {
+         "t": "text",
+         "tag": "h3",
+         "text": "{{Category}}",
+         "bind": "Category"
+        },
+        {
+         "t": "text",
+         "tag": "p",
+         "text": "{{Credit line}}",
+         "bind": "Credit line"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "frameId": "XOJh0Gj6X",
+     "name": "Badges",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "image",
+       "src": "https://framerusercontent.com/images/vhMULfCIaAAVStKDj25WmXG14h4.png",
+       "alt": "Best of Haywood 2023 No. 1 Boutique and Men’s Apparel badge"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Best of Haywood 2023 badge. Credit: The Mountaineer."
+      },
+      {
+       "t": "image",
+       "src": "https://framerusercontent.com/images/U3msWiX6lfJVQ8aJLd5en8xzcjs.png",
+       "alt": "Best of Haywood 2026 winners page 40, shopping and retail"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Best of Haywood 2026 magazine, page 40. Credit: The Mountaineer."
+      }
+     ]
+    },
+    {
+     "frameId": "nwcaPFvKl",
+     "name": "Quotes",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "From Google reviews"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "In their words."
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "“Jr can tell you what seed and fertilizer for any type of dirt.”"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Google review, 2023"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "“Pull around back for your silt fencing. Truly something for everyone.”"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Google review"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "“Best source for seeding, erosion control materials in WNC.”"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Google review, June 2026"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "“They have everything in stock.”"
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Google review from a contractor"
+      }
+     ]
+    },
+    {
+     "frameId": "V4IpQWILT",
+     "name": "Press",
+     "htmlTag": "section",
+     "background": "#F3F3F1",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Press"
+      },
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Silt fence for the Asheville airport runway."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Stormwater Solutions reported in July 2017 that the silt fence and erosion control on the 2016 Asheville Regional Airport runway project came from Pioneer Seed and Supply in Waynesville."
+      },
+      {
+       "t": "button",
+       "label": "Read our Google reviews",
+       "href": "https://www.google.com/maps/search/?api=1&query=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      }
+     ]
+    },
+    {
+     "frameId": "lFrsYgAZu",
+     "name": "Call band",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Come see us on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "970 Brown Ave, Waynesville. Monday to Friday 8 to 5, Saturday 10 to 2."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/contact",
+   "pageId": "OZKbc_8xG",
+   "desktopBreakpointId": "tgjttLaJR",
+   "draft": false,
+   "layoutTemplate": "drmFm0__H",
+   "metadata": {
+    "title": "Contact Pioneer Supply | Waynesville NC",
+    "description": "Call (828) 452-1197, email pioneersupply@att.net or visit 970 Brown Ave, Waynesville NC 28786.",
+    "socialImage": null
+   },
+   "background": "#FFFFFF",
+   "sections": [
+    {
+     "frameId": "DowwSsohZ",
+     "name": "Hero",
+     "htmlTag": "section",
+     "background": "#141110",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Contact"
+      },
+      {
+       "t": "text",
+       "tag": "h1",
+       "text": "Fastest way is a phone call."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Call"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "(828) 452-1197"
+      },
+      {
+       "t": "button",
+       "label": "(828) 452-1197",
+       "href": "tel:+18284521197",
+       "card": true
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Email"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "pioneersupply@att.net"
+      },
+      {
+       "t": "button",
+       "label": "pioneersupply@att.net",
+       "href": "mailto:pioneersupply@att.net",
+       "card": true
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Visit"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "970 Brown Ave, Waynesville, NC 28786"
+      },
+      {
+       "t": "button",
+       "label": "970 Brown Ave, Waynesville, NC 28786",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC",
+       "card": true
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Contractors"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Send your list to the Pro Desk"
+      },
+      {
+       "t": "button",
+       "label": "Send your list to the Pro Desk",
+       "href": "/pro",
+       "card": true
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Facebook"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "Message us on Facebook"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916",
+       "card": true
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "Instagram"
+      },
+      {
+       "t": "text",
+       "tag": "h3",
+       "text": "@pioneersupply"
+      },
+      {
+       "t": "button",
+       "label": "@pioneersupply",
+       "href": "https://www.instagram.com/pioneersupply/",
+       "card": true
+      }
+     ]
+    },
+    {
+     "frameId": "vkyj2o795",
+     "name": "Call band",
+     "htmlTag": "section",
+     "background": "#1F3D2C",
+     "blocks": [
+      {
+       "t": "text",
+       "tag": "h2",
+       "text": "Come see us on Brown Ave."
+      },
+      {
+       "t": "text",
+       "tag": "p",
+       "text": "970 Brown Ave, Waynesville. Monday to Friday 8 to 5, Saturday 10 to 2."
+      },
+      {
+       "t": "button",
+       "label": "Call (828) 452-1197",
+       "href": "tel:+18284521197"
+      },
+      {
+       "t": "button",
+       "label": "Get directions",
+       "href": "https://maps.google.com/?q=Pioneer+Supply+970+Brown+Ave+Waynesville+NC"
+      },
+      {
+       "t": "button",
+       "label": "Message us on Facebook",
+       "href": "https://www.facebook.com/profile.php?id=100055086835916"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cms": {
+  "FAQs": {
+   "id": "bVzoiMpVa",
+   "fields": [
+    {
+     "id": "MPltKPDGO",
+     "name": "Question",
+     "type": "string"
+    },
+    {
+     "id": "OhQqR0vy9",
+     "name": "Slug",
+     "type": "slug"
+    },
+    {
+     "id": "ogRjxpG5f",
+     "name": "Answer",
+     "type": "string"
+    },
+    {
+     "id": "QpGaavfqR",
+     "name": "Topic slug",
+     "type": "string"
+    }
+   ],
+   "items": [
+    {
+     "slug": "faq-17",
+     "_id": "iABLn3emp",
+     "Question": "Do you carry kids Carhartt?",
+     "Slug": "faq-17",
+     "Answer": "Yes. Kids Carhartt stays on the wall, along with Local Boy tees and baby gifts.",
+     "Topic slug": "kids"
+    },
+    {
+     "slug": "faq-16",
+     "_id": "o_atgjY3o",
+     "Question": "How do I see new arrivals?",
+     "Slug": "faq-16",
+     "Answer": "New arrivals post first on Instagram and TikTok, @pioneersupply, and on the News page.",
+     "Topic slug": "boutique"
+    },
+    {
+     "slug": "faq-15",
+     "_id": "r6FASGvZt",
+     "Question": "What if my size isn’t in stock?",
+     "Slug": "faq-15",
+     "Answer": "It goes on the Friday order and usually lands in a few days.",
+     "Topic slug": "boots"
+    },
+    {
+     "slug": "faq-14",
+     "_id": "S0cktMsPt",
+     "Question": "Do you sell FR clothing?",
+     "Slug": "faq-14",
+     "Answer": "Flame resistant workwear is available by order. Tell us the sizes and the rating you need.",
+     "Topic slug": "workwear"
+    },
+    {
+     "slug": "faq-13",
+     "_id": "sDwxujKVW",
+     "Question": "Can you embroider our company logo?",
+     "Slug": "faq-13",
+     "Answer": "Yes. Custom uniforms and logo embroidery are done for local crews and businesses. Send a quote request from the Uniforms and Embroidery page.",
+     "Topic slug": "workwear"
+    },
+    {
+     "slug": "faq-12",
+     "_id": "CnyefrkT6",
+     "Question": "Is Pioneer a Carhartt dealer?",
+     "Slug": "faq-12",
+     "Answer": "Yes, one of the largest Carhartt dealers in Western North Carolina, with men’s, women’s and kids sizes on the wall.",
+     "Topic slug": "workwear"
+    },
+    {
+     "slug": "faq-11",
+     "_id": "aljqlU5uw",
+     "Question": "Can you order feed you don’t stock?",
+     "Slug": "faq-11",
+     "Answer": "We order every Friday. If your feed is not on the shelf, it will usually be in within a few days.",
+     "Topic slug": "feed"
+    },
+    {
+     "slug": "faq-10",
+     "_id": "Mrqrrl2Ag",
+     "Question": "Do I need lime?",
+     "Slug": "faq-10",
+     "Answer": "Most mountain soil runs acidic, so most new seedings here need it. A soil test from the NC Department of Agriculture tells you how much.",
+     "Topic slug": "lime-and-fertilizer"
+    },
+    {
+     "slug": "faq-9",
+     "_id": "aeAxPb6KZ",
+     "Question": "Do you carry Infiltrator chambers?",
+     "Slug": "faq-9",
+     "Answer": "Yes. Bring your permit or system design to the counter and we will help you get the chambers and fittings.",
+     "Topic slug": "septic-supplies"
+    },
+    {
+     "slug": "faq-8",
+     "_id": "GJyX7AED5",
+     "Question": "Are you a Bowie dealer?",
+     "Slug": "faq-8",
+     "Answer": "Yes. Ask at the counter about Bowie hydroseeders, parts and the supplies that go in the tank.",
+     "Topic slug": "hydroseeding"
+    },
+    {
+     "slug": "faq-7",
+     "_id": "bOF04icKI",
+     "Question": "Do you carry Lane pipe?",
+     "Slug": "faq-7",
+     "Answer": "Yes. Our culvert and drainage pipe comes from Lane, in both metal and plastic, along with corrugated and flex drainage pipe, PVC and fittings.",
+     "Topic slug": "culvert-and-drainage-pipe"
+    },
+    {
+     "slug": "faq-6",
+     "_id": "qMyQG2xkW",
+     "Question": "What size culvert do I need for my driveway?",
+     "Slug": "faq-6",
+     "Answer": "It depends on the ditch and who maintains the road. On a state road NCDOT issues the driveway permit and sets the size, so check with them first, then bring the size and length to us.",
+     "Topic slug": "culvert-and-drainage-pipe"
+    },
+    {
+     "slug": "faq-5",
+     "_id": "L9XGJvjWB",
+     "Question": "Do you sell to contractors?",
+     "Slug": "faq-5",
+     "Answer": "Yes. Contractors are a big part of the yard. Ask about a contractor account and delivery on the Pro Desk page or at the counter.",
+     "Topic slug": "erosion-control"
+    },
+    {
+     "slug": "faq-4",
+     "_id": "FmxuXIw3y",
+     "Question": "Do you have silt fence in stock?",
+     "Slug": "faq-4",
+     "Answer": "Silt fence is a yard staple. Pull around back at 970 Brown Ave, or call (828) 452-1197 to check what is in stock.",
+     "Topic slug": "erosion-control"
+    },
+    {
+     "slug": "faq-3",
+     "_id": "B6DdQKTlf",
+     "Question": "Can I call before I come in?",
+     "Slug": "faq-3",
+     "Answer": "Yes. Call (828) 452-1197 and we will tell you what is in stock.",
+     "Topic slug": "grass-seed"
+    },
+    {
+     "slug": "faq-2",
+     "_id": "haqD3jORr",
+     "Question": "When should I plant grass seed in Haywood County?",
+     "Slug": "faq-2",
+     "Answer": "Late summer into early fall is the best window for fescue in the mountains, with spring as a second choice if you can keep it watered. Ask at the counter for your spot.",
+     "Topic slug": "grass-seed"
+    },
+    {
+     "slug": "faq-1",
+     "_id": "hHxFxt7vs",
+     "Question": "Do you sell grass seed by the pound?",
+     "Slug": "faq-1",
+     "Answer": "Yes. Seed is sold by the pound, the bag and the pallet. Tell us where it’s going and Jr will help you pick the mix.",
+     "Topic slug": "grass-seed"
+    }
+   ]
+  },
+  "Guides": {
+   "id": "GJldKmZj1",
+   "fields": [
+    {
+     "id": "SRitJGR5c",
+     "name": "Title",
+     "type": "string"
+    },
+    {
+     "id": "T1N1DsMi1",
+     "name": "Slug",
+     "type": "slug"
+    },
+    {
+     "id": "P8Kljbrou",
+     "name": "Short answer",
+     "type": "string"
+    },
+    {
+     "id": "JoBbQblqi",
+     "name": "Body",
+     "type": "richtext"
+    },
+    {
+     "id": "a3AqTLhak",
+     "name": "Updated",
+     "type": "date"
+    },
+    {
+     "id": "TLu7RXnJt",
+     "name": "Sources",
+     "type": "string"
+    },
+    {
+     "id": "Dev0KTIIq",
+     "name": "Reviewed by",
+     "type": "string"
+    }
+   ],
+   "items": [
+    {
+     "slug": "when-to-plant-grass-seed-in-western-north-carolina",
+     "_id": "CVLnYbZJz",
+     "_draft": true,
+     "Title": "When to plant grass seed in Western North Carolina",
+     "Slug": "when-to-plant-grass-seed-in-western-north-carolina",
+     "Short answer": "For tall fescue lawns in the mountains, late summer into early fall is the best window: warm soil, cool nights and fall rain. Spring is the second choice if you can water through the first summer.",
+     "Body": "<p>Cool season grasses like tall fescue run most Haywood County lawns. They sprout best when the soil is still warm and the air has started to cool, which up here means late summer into early fall.</p><h3>Spring seeding</h3><p>You can seed in spring, but young grass has to survive its first summer. Plan to water, and expect to overseed in fall.</p><h3>Before you seed</h3><p>Get a soil test from the NC Department of Agriculture, lime if the report says so, and use a starter fertilizer. Then bring your square footage to the counter.</p>",
+     "Updated": "2026-12-09T00:00:00.000Z",
+     "Sources": "NC State Extension TurfFiles (turffiles.ncsu.edu); NC Department of Agriculture soil testing",
+     "Reviewed by": "Jr Frisbee"
+    },
+    {
+     "slug": "hydroseeding-vs-sod-on-a-mountain-lot",
+     "_id": "YnnpO5oN2",
+     "_draft": true,
+     "Title": "Hydroseeding vs sod on a mountain lot",
+     "Slug": "hydroseeding-vs-sod-on-a-mountain-lot",
+     "Short answer": "Sod is instant but expensive and hard to lay on steep ground. Hydroseeding costs less per square foot, sprays onto slopes a crew cannot safely sod, and the mulch holds seed and soil while it grows in.",
+     "Body": "<p>Both get you grass. The difference is the slope, the budget and how fast you need it green.</p><h3>Where hydroseeding wins</h3><p>Steep banks, big areas and job sites that need erosion control fast. The fiber mulch and tackifier hold seed and soil in place while it germinates.</p><h3>Where sod wins</h3><p>Small, flat, high traffic yards where you need it green this week.</p><p>Pioneer started in 1979 with a hydroseeder. Ask at the counter who runs one in your area.</p>",
+     "Updated": "2026-12-09T00:00:00.000Z",
+     "Sources": "Pioneer Supply counter experience since 1979",
+     "Reviewed by": "Jr Frisbee"
+    },
+    {
+     "slug": "how-much-grass-seed-do-i-need-per-acre",
+     "_id": "JS2XRbY7Y",
+     "_draft": true,
+     "Title": "How much grass seed do I need per acre?",
+     "Slug": "how-much-grass-seed-do-i-need-per-acre",
+     "Short answer": "It depends on the grass and the job. Lawn fescue goes down far heavier than a pasture mix. Use the seed calculator for a starting number, then confirm the rate for your mix at the counter.",
+     "Body": "<p>Seed rates are given per 1,000 square feet for lawns and per acre for pasture. An acre is 43,560 square feet.</p><h3>Lawn versus pasture</h3><p>A new fescue lawn is seeded thick so it fills in fast. Pasture and hay ground is seeded lighter. Wildlife plots vary by mix.</p><p>The seed calculator gives a starting number from NC State Extension guidance. Bring it to the counter and Jr will check it against the bag.</p>",
+     "Updated": "2026-12-09T00:00:00.000Z",
+     "Sources": "NC State Extension TurfFiles; NC State Extension forage guidance",
+     "Reviewed by": "Jr Frisbee"
+    },
+    {
+     "slug": "what-size-culvert-do-i-need-for-my-driveway",
+     "_id": "TDmwqSZ6l",
+     "_draft": true,
+     "Title": "What size culvert do I need for my driveway?",
+     "Slug": "what-size-culvert-do-i-need-for-my-driveway",
+     "Short answer": "It depends on how much water the ditch carries and who maintains the road. On a state road, NCDOT issues the driveway permit and sets the pipe size, so check with your NCDOT district office before you buy.",
+     "Body": "<p>A culvert that is too small backs water up over your driveway in the first big storm. One that is too big costs more than it needs to.</p><h3>Start with who owns the road</h3><p>If your driveway connects to a state maintained road, you need an NCDOT driveway permit, and the permit spells out the culvert. County and private roads have their own rules.</p><h3>Then come see us</h3><p>Bring the size and length and we will load Lane HDPE pipe from the yard.</p>",
+     "Updated": "2026-12-09T00:00:00.000Z",
+     "Sources": "NCDOT driveway permit rules",
+     "Reviewed by": "Jr Frisbee"
+    }
+   ]
+  },
+  "Brands": {
+   "id": "jjSHCOrcI",
+   "fields": [
+    {
+     "id": "iY_qrLiFg",
+     "name": "Name",
+     "type": "string"
+    },
+    {
+     "id": "Rma82IIJA",
+     "name": "Slug",
+     "type": "slug"
+    },
+    {
+     "id": "McapLsv0T",
+     "name": "Logo",
+     "type": "image"
+    },
+    {
+     "id": "HUfWMPpy7",
+     "name": "Side",
+     "type": "enum",
+     "options": [
+      "Yard",
+      "Store"
+     ]
+    },
+    {
+     "id": "w_BXPEl1k",
+     "name": "What we carry",
+     "type": "string"
+    },
+    {
+     "id": "wvRmDBbfX",
+     "name": "About",
+     "type": "string"
+    },
+    {
+     "id": "nWp0VFoki",
+     "name": "Brand site",
+     "type": "link"
+    },
+    {
+     "id": "Gonp0DO2d",
+     "name": "Order",
+     "type": "number"
+    }
+   ],
+   "items": [
+    {
+     "slug": "bowie",
+     "_id": "uAxrcYhRL",
+     "Name": "Bowie",
+     "Slug": "bowie",
+     "Logo": {
+      "src": "https://framerusercontent.com/images/36ECUBl0zsLi30MOZU7jRjRQR0.svg",
+      "alt": "Bowie logo"
+     },
+     "Side": "Yard",
+     "What we carry": "Hydroseeders",
+     "About": "Bowie hydroseeders and the supplies that go in the tank. Pioneer started in 1979 with grass seed and a hydroseeder.",
+     "Brand site": "https://www.bowieindustries.com",
+     "Order": 10
+    },
+    {
+     "slug": "lane",
+     "_id": "MJ3buiVzv",
+     "Name": "Lane",
+     "Slug": "lane",
+     "Logo": {
+      "src": "https://framerusercontent.com/images/dSqGju7TRsmx3KxyaGdfkZtKnY.png",
+      "alt": "Lane logo"
+     },
+     "Side": "Yard",
+     "What we carry": "Metal and plastic culvert and drainage pipe",
+     "About": "Lane Enterprises metal and plastic pipe for driveway culverts and drainage, stacked in the yard on Brown Ave.",
+     "Brand site": "https://www.lane-enterprises.com",
+     "Order": 9
+    },
+    {
+     "slug": "infiltrator",
+     "_id": "hrKlyQQRq",
+     "Name": "Infiltrator",
+     "Slug": "infiltrator",
+     "Logo": null,
+     "Side": "Yard",
+     "What we carry": "Septic chambers and fittings",
+     "About": "Infiltrator septic chambers and the parts that go with them, for installers and for homeowners working with one.",
+     "Brand site": "https://www.infiltratorwater.com",
+     "Order": 8
+    },
+    {
+     "slug": "heybo",
+     "_id": "TkbNR9DPl",
+     "Name": "Heybo",
+     "Slug": "heybo",
+     "Logo": null,
+     "Side": "Store",
+     "What we carry": "Outdoor tees and performance shirts",
+     "About": "Heybo outdoor tees and performance shirts.",
+     "Brand site": null,
+     "Order": 7
+    },
+    {
+     "slug": "lulumac",
+     "_id": "kKn7CmZVq",
+     "Name": "Lulumac",
+     "Slug": "lulumac",
+     "Logo": null,
+     "Side": "Store",
+     "What we carry": "Pullovers and boutique pieces",
+     "About": "Lulumac pullovers on the women’s side of the store.",
+     "Brand site": null,
+     "Order": 6
+    },
+    {
+     "slug": "ole-boy",
+     "_id": "oz0Kntpa3",
+     "Name": "Ole Boy",
+     "Slug": "ole-boy",
+     "Logo": {
+      "src": "https://framerusercontent.com/images/Cn5UejsCzPBj09k8TZDO6bEl1I.png",
+      "alt": "Ole Boy logo"
+     },
+     "Side": "Store",
+     "What we carry": "Outdoor inspired apparel",
+     "About": "Ole Boy outdoor apparel. Pioneer is listed on the Ole Boy store locator.",
+     "Brand site": "https://oleboy.com",
+     "Order": 5
+    },
+    {
+     "slug": "life-is-good",
+     "_id": "JCt7BREZ5",
+     "Name": "Life Is Good",
+     "Slug": "life-is-good",
+     "Logo": {
+      "src": "https://framerusercontent.com/images/T1DzWhdtV78UMhgXVKMOtqj5us.png",
+      "alt": "Life Is Good logo"
+     },
+     "Side": "Store",
+     "What we carry": "Tees, hats and gifts",
+     "About": "Life Is Good tees and hats. An easy gift for anybody on your list.",
+     "Brand site": "https://www.lifeisgood.com",
+     "Order": 4
+    },
+    {
+     "slug": "simply-southern",
+     "_id": "o7JQV7dZL",
+     "Name": "Simply Southern",
+     "Slug": "simply-southern",
+     "Logo": null,
+     "Side": "Store",
+     "What we carry": "Graphic tees and gifts",
+     "About": "Simply Southern tees in the bright colors and prints people ask for by name.",
+     "Brand site": "https://simplysouthern.com",
+     "Order": 3
+    },
+    {
+     "slug": "local-boy",
+     "_id": "P_UXHCYGS",
+     "Name": "Local Boy",
+     "Slug": "local-boy",
+     "Logo": {
+      "src": "https://framerusercontent.com/images/gQZzuN226IkESGY5IkhTFse3WHA.png",
+      "alt": "Local Boy logo"
+     },
+     "Side": "Store",
+     "What we carry": "Outdoor tees and hats for kids and adults",
+     "About": "Local Boy Outfitters tees, hoodies and hats in kids and adult sizes. A favorite for game day and the first cold Friday of fall.",
+     "Brand site": "https://localboyoutfitters.com",
+     "Order": 2
+    },
+    {
+     "slug": "ariat",
+     "_id": "XVnLvnSCy",
+     "Name": "Ariat",
+     "Slug": "ariat",
+     "Logo": {
+      "src": "https://framerusercontent.com/images/tXRN5aDaDMFSdw4SaVqbtvWVf4.svg",
+      "alt": "Ariat logo"
+     },
+     "Side": "Store",
+     "What we carry": "Work and western boots, shirts and jeans",
+     "About": "Ariat work boots and western boots, plus shirts and jeans. If your size is not on the shelf it can come in on the Friday order.",
+     "Brand site": "https://www.ariat.com",
+     "Order": 1
+    },
+    {
+     "slug": "carhartt",
+     "_id": "TnZE61_Yl",
+     "Name": "Carhartt",
+     "Slug": "carhartt",
+     "Logo": {
+      "src": "https://framerusercontent.com/images/RS2Be1MZWETYJ2iwAhdPIZFWsg.webp",
+      "alt": "Carhartt logo"
+     },
+     "Side": "Store",
+     "What we carry": "Workwear, kids, hats, jackets, bibs and overalls",
+     "About": "One of the largest Carhartt dealers in WNC. Duck jackets, bibs, overalls, Force shirts, hats and kids sizes on the wall. Anything we are out of goes on the Friday order.",
+     "Brand site": "https://www.carhartt.com",
+     "Order": 0
+    }
+   ]
+  },
+  "Store Lines": {
+   "id": "PTGj45JZE",
+   "fields": [
+    {
+     "id": "HGSs9lREu",
+     "name": "Name",
+     "type": "string"
+    },
+    {
+     "id": "ZyBI6bryQ",
+     "name": "Slug",
+     "type": "slug"
+    },
+    {
+     "id": "nxN7Mg5Le",
+     "name": "Short line",
+     "type": "string"
+    },
+    {
+     "id": "dlZQw7YV8",
+     "name": "Answer first",
+     "type": "string"
+    },
+    {
+     "id": "cntTtLdlm",
+     "name": "Photo",
+     "type": "image"
+    },
+    {
+     "id": "s20ai73ky",
+     "name": "Body",
+     "type": "richtext"
+    },
+    {
+     "id": "xhQOShBXq",
+     "name": "What we carry",
+     "type": "string"
+    },
+    {
+     "id": "u2MnMjSRS",
+     "name": "Brands",
+     "type": "multicollectionreference",
+     "collection": "Brands"
+    },
+    {
+     "id": "lA8ZwAv3V",
+     "name": "SEO title",
+     "type": "string"
+    },
+    {
+     "id": "hUK7vgURP",
+     "name": "SEO description",
+     "type": "string"
+    },
+    {
+     "id": "Fy3dtcxHK",
+     "name": "Order",
+     "type": "number"
+    }
+   ],
+   "items": [
+    {
+     "slug": "hunting-and-casual",
+     "_id": "IdBojr0i_",
+     "Name": "Hunting and casual",
+     "Slug": "hunting-and-casual",
+     "Short line": "Tees, hats and hunting clothes for the weekend.",
+     "Answer first": "Pioneer Supply carries hunting and casual clothing in Waynesville: Local Boy, Heybo, Ole Boy, Simply Southern and Life Is Good tees and hats, plus hunting layers for the season. Everything for the work and the weekend.",
+     "Photo": {
+      "src": "https://framerusercontent.com/images/ojMa8Ya78LO3U29se146HtFGD2s.jpg",
+      "alt": "Hunting and casual at Pioneer Supply, Waynesville NC"
+     },
+     "Body": "<p>The weekend half of the store: tees, hats and hunting layers.</p>",
+     "What we carry": "Local Boy · Heybo · Ole Boy · Simply Southern · Life Is Good · Hats · Hunting layers",
+     "Brands": [
+      "local-boy",
+      "heybo",
+      "ole-boy",
+      "simply-southern",
+      "life-is-good"
+     ],
+     "SEO title": "Hunting and Casual Clothing in Waynesville, NC | Pioneer Supply",
+     "SEO description": "Local Boy, Heybo, Ole Boy, Simply Southern and Life Is Good, plus hunting layers at 970 Brown Ave, Waynesville.",
+     "Order": 4
+    },
+    {
+     "slug": "kids",
+     "_id": "yVBzOVoM9",
+     "Name": "Kids",
+     "Slug": "kids",
+     "Short line": "Kids Carhartt, Local Boy and baby gifts.",
+     "Answer first": "Pioneer Supply carries kids Carhartt, Local Boy and baby and kids gifts at 970 Brown Ave in Waynesville. Little bibs, hoodies and game day tees, plus candy at the checkout for anybody who behaved.",
+     "Photo": {
+      "src": "https://framerusercontent.com/images/Khvrm9gbMSKcg95VypAKvfB57k.jpg",
+      "alt": "Kids at Pioneer Supply, Waynesville NC"
+     },
+     "Body": "<p>Same Carhartt as Dad, smaller. Kids sizes stay on the wall and Local Boy tees are a game day favorite.</p>",
+     "What we carry": "Kids Carhartt · Local Boy kids · Baby gifts",
+     "Brands": [
+      "carhartt",
+      "local-boy"
+     ],
+     "SEO title": "Kids Carhartt and Local Boy in Waynesville, NC | Pioneer Supply",
+     "SEO description": "Kids Carhartt, Local Boy tees and baby gifts at 970 Brown Ave, Waynesville.",
+     "Order": 3
+    },
+    {
+     "slug": "boutique",
+     "_id": "RwsZZ7bG5",
+     "Name": "Boutique",
+     "Slug": "boutique",
+     "Short line": "Women’s clothing, jewelry and accessories through the arch.",
+     "Answer first": "The Pioneer Supply boutique is the women’s side of the store at 970 Brown Ave in Waynesville: clothing, pink Carhartt, jewelry, accessories and gifts. Haywood County voted it No. 1 Boutique in 2023. New arrivals land every week and show up first on Instagram and TikTok.",
+     "Photo": {
+      "src": "https://framerusercontent.com/images/RwPpV8oFUo6YU4EYdpkYZdjuzw.jpg",
+      "alt": "Boutique at Pioneer Supply, Waynesville NC"
+     },
+     "Body": "<p>Through the arch, past the bear, is the boutique Haywood County keeps voting for.</p><h3>New every week</h3><p>New arrivals hit the floor weekly. Follow along on Instagram and TikTok for first looks, then come try it on.</p><h3>Sale days</h3><p>Small Business Saturday, pop ups with local makers and boutique sales get posted on the News page.</p>",
+     "What we carry": "Women’s clothing · Pink Carhartt · Jewelry · Accessories · Gifts",
+     "Brands": [
+      "lulumac",
+      "simply-southern",
+      "life-is-good"
+     ],
+     "SEO title": "Women’s Boutique in Waynesville, NC | Pioneer Supply",
+     "SEO description": "Women’s boutique clothing, jewelry and accessories at 970 Brown Ave, Waynesville. Best of Haywood No. 1 Boutique 2023. New arrivals weekly.",
+     "Order": 2
+    },
+    {
+     "slug": "boots",
+     "_id": "uul5zL_xa",
+     "Name": "Boots",
+     "Slug": "boots",
+     "Short line": "Work, western and hunting boots, Ariat on the wall.",
+     "Answer first": "Pioneer Supply carries work boots, western boots and hunting boots at 970 Brown Ave in Waynesville, with Ariat on the wall. Try them on, and if your size is not in stock it can come in on the Friday order. Voted No. 3 Shoe Store in the 2025 Best of Haywood.",
+     "Photo": {
+      "src": "https://framerusercontent.com/images/OE0OWcZDtNEMfACGPdqzOWP1DQ.jpg",
+      "alt": "Boots at Pioneer Supply, Waynesville NC"
+     },
+     "Body": "<p>Boots get tried on, not guessed at. Come in, sit down and try the pair.</p><h3>What’s on the wall</h3><p>Ariat work and western boots plus hunting boots for the season.</p>",
+     "What we carry": "Ariat work boots · Western boots · Hunting boots",
+     "Brands": [
+      "ariat"
+     ],
+     "SEO title": "Work Boots and Western Boots in Waynesville, NC | Pioneer Supply",
+     "SEO description": "Ariat work and western boots plus hunting boots at 970 Brown Ave, Waynesville. Special orders every Friday.",
+     "Order": 1
+    },
+    {
+     "slug": "workwear",
+     "_id": "gz1G1IQsz",
+     "Name": "Workwear",
+     "Slug": "workwear",
+     "Short line": "Carhartt for men, women and kids, plus FR by order.",
+     "Answer first": "Pioneer Supply is one of the largest Carhartt dealers in Western North Carolina, at 970 Brown Ave in Waynesville. Jackets, bibs, overalls, shirts, hats and kids sizes on the wall, Ariat and FR workwear by order, and in house logo embroidery for crews. Voted No. 1 Men’s Apparel in Haywood County in 2025 and 2026.",
+     "Photo": {
+      "src": "https://framerusercontent.com/images/qp6n9U8hbCu08ZvcnjwHPXxULoY.jpg",
+      "alt": "Workwear at Pioneer Supply, Waynesville NC"
+     },
+     "Body": "<p>Walk in and the Carhartt wall is the first thing you see: cubbies of duck canvas, denim and Force shirts, floor to ceiling.</p><h3>Sizes and special orders</h3><p>If your size or color is not on the shelf, it goes on the Friday order and lands in a few days.</p><h3>For crews</h3><p>Company uniforms, FR workwear by order and your logo embroidered right here. See Uniforms and Embroidery.</p>",
+     "What we carry": "Carhartt jackets, bibs and overalls · Work shirts and jeans · Hats and beanies · Kids Carhartt · FR workwear by order",
+     "Brands": [
+      "carhartt",
+      "ariat"
+     ],
+     "SEO title": "Carhartt Dealer in Waynesville, NC | Pioneer Supply",
+     "SEO description": "One of the largest Carhartt dealers in WNC. Workwear, FR by order and logo embroidery at 970 Brown Ave, Waynesville. Best of Haywood 2025 and 2026.",
+     "Order": 0
+    }
+   ]
+  },
+  "News": {
+   "id": "aJmE55sSt",
+   "fields": [
+    {
+     "id": "hEVzjfeKK",
+     "name": "Title",
+     "type": "string"
+    },
+    {
+     "id": "FNwB9O0Ga",
+     "name": "Slug",
+     "type": "slug"
+    },
+    {
+     "id": "oFuNAZzRb",
+     "name": "Date",
+     "type": "date"
+    },
+    {
+     "id": "Omr6WMU4R",
+     "name": "Category",
+     "type": "string"
+    },
+    {
+     "id": "bj4abaC7A",
+     "name": "Summary",
+     "type": "string"
+    },
+    {
+     "id": "LJh9Tkql9",
+     "name": "Cover",
+     "type": "image"
+    },
+    {
+     "id": "e7semNvq1",
+     "name": "Body",
+     "type": "richtext"
+    },
+    {
+     "id": "HyVtTo0DH",
+     "name": "Original post",
+     "type": "link"
+    }
+   ],
+   "items": [
+    {
+     "slug": "haywood-county-voted-pioneer-again",
+     "_id": "V0EUI_1OM",
+     "_draft": true,
+     "Title": "Haywood County voted Pioneer again",
+     "Slug": "haywood-county-voted-pioneer-again",
+     "Date": "2026-06-01T00:00:00.000Z",
+     "Category": "Awards",
+     "Summary": "Best of Haywood 2026: No. 1 Men’s Apparel, No. 2 Women’s Apparel and No. 3 Boutique.",
+     "Cover": {
+      "src": "https://framerusercontent.com/images/qp6n9U8hbCu08ZvcnjwHPXxULoY.jpg",
+      "alt": "Haywood County voted Pioneer again"
+     },
+     "Body": "<p>The 2026 Best of Haywood results are in, printed on page 40 of The Mountaineer’s Best of Haywood magazine. Pioneer finished No. 1 in Men’s Apparel, No. 2 in Women’s Apparel and No. 3 for Boutique.</p><p>That makes two years running at No. 1 for Men’s Apparel. Thank you, Haywood County.</p>",
+     "Original post": null
+    },
+    {
+     "slug": "game-day-tees-for-county-clash",
+     "_id": "SraqQaUGw",
+     "Title": "Game day tees for Friday night",
+     "Slug": "game-day-tees-for-county-clash",
+     "Date": "2026-08-19T00:00:00.000Z",
+     "Category": "New arrivals",
+     "Summary": "Game day tees for the whole family are on the floor.",
+     "Cover": {
+      "src": "https://framerusercontent.com/images/VkUNo5N0GEeNfZEa0Ixqha76M.jpg",
+      "alt": "Game day tees for county clash"
+     },
+     "Body": "<p>Friday night football is back. Game day tees are on the floor for the whole family.</p>",
+     "Original post": "https://www.instagram.com/pioneersupply/"
+    },
+    {
+     "slug": "saturday-boutique-sale",
+     "_id": "DTPqgao4y",
+     "Title": "Saturday boutique sale",
+     "Slug": "saturday-boutique-sale",
+     "Date": "2026-10-02T00:00:00.000Z",
+     "Category": "Sales",
+     "Summary": "Open Saturday 9 to 1 with 20 percent off all boutique.",
+     "Cover": {
+      "src": "https://framerusercontent.com/images/PmP5XjRdLlAKixsSJwY35he5s.jpg",
+      "alt": "Saturday boutique sale"
+     },
+     "Body": "<p>We opened Saturday 9 to 1 with 20 percent off everything in the boutique. Sales like this get posted here and on Instagram first.</p>",
+     "Original post": "https://www.instagram.com/pioneersupply/"
+    },
+    {
+     "slug": "new-arrivals-in-the-boutique",
+     "_id": "I70nPRWVz",
+     "Title": "New arrivals in the boutique",
+     "Slug": "new-arrivals-in-the-boutique",
+     "Date": "2026-10-12T00:00:00.000Z",
+     "Category": "New arrivals",
+     "Summary": "Fall layers, denim and sweaters just hit the floor.",
+     "Cover": {
+      "src": "https://framerusercontent.com/images/JzAGSUp4cXzGccmgCfGRpp4TBtk.jpg",
+      "alt": "New arrivals in the boutique"
+     },
+     "Body": "<p>Fall layers, denim and sweaters just landed in the boutique. New pieces come in every week, and they show up first on our Instagram and TikTok.</p>",
+     "Original post": "https://www.instagram.com/pioneersupply/"
+    },
+    {
+     "slug": "pink-carhartt-overalls-are-back",
+     "_id": "NFfHfG1vV",
+     "Title": "Pink Carhartt overalls are back",
+     "Slug": "pink-carhartt-overalls-are-back",
+     "Date": "2026-10-18T00:00:00.000Z",
+     "Category": "New arrivals",
+     "Summary": "The pink Carhartt overalls everybody asked about are on the boutique floor.",
+     "Cover": {
+      "src": "https://framerusercontent.com/images/hWD3Hj4Ef5LOLiuxVGVFhURw.jpg",
+      "alt": "Pink Carhartt overalls are back"
+     },
+     "Body": "<p>They sold through fast last time. The pink Carhartt overalls are back on the boutique side of the store.</p><p>Sizes go quick, so call (828) 452-1197 if you want one held.</p>",
+     "Original post": "https://www.instagram.com/pioneersupply/"
+    },
+    {
+     "slug": "pretty-little-trucker-hat-bar-comes-to-pioneer",
+     "_id": "sqbaPkrMN",
+     "Title": "Pretty Little Trucker hat bar comes to Pioneer",
+     "Slug": "pretty-little-trucker-hat-bar-comes-to-pioneer",
+     "Date": "2026-11-23T00:00:00.000Z",
+     "Category": "Events",
+     "Summary": "Build your own trucker hat out front on Small Business Saturday.",
+     "Cover": {
+      "src": "https://framerusercontent.com/images/kBB5Z16TOPKWQ7FC8mUy4S2YWk.jpg",
+      "alt": "Pretty Little Trucker hat bar comes to Pioneer"
+     },
+     "Body": "<p>The Pretty Little Trucker hat bar set up in front of Pioneer Supply on Small Business Saturday, 10 to 3. Pick a hat, pick your patches, walk out with one nobody else has.</p>",
+     "Original post": "https://www.instagram.com/pioneersupply/"
+    },
+    {
+     "slug": "small-business-saturday-on-brown-ave",
+     "_id": "NTURpSGZJ",
+     "Title": "Small Business Saturday on Brown Ave",
+     "Slug": "small-business-saturday-on-brown-ave",
+     "Date": "2026-11-24T00:00:00.000Z",
+     "Category": "Events",
+     "Summary": "Pioneer was open 10 to 3 on Small Business Saturday, Nov 28, with the Pretty Little Trucker hat bar out front and JK Crafts inside.",
+     "Cover": {
+      "src": "https://framerusercontent.com/images/75XGARAoUcuXUBI91tteV47GYp8.jpg",
+      "alt": "Small Business Saturday on Brown Ave"
+     },
+     "Body": "<p>Small Business Saturday landed on November 28 this year, and Pioneer opened 10 to 3 for it.</p><p>The Pretty Little Trucker hat bar set up in front of the store, and JK Crafts brought homemade stocking stuffers inside. Thanks to everybody who shopped small in Waynesville.</p><p>Watch this page and our Instagram for the next pop up.</p>",
+     "Original post": "https://www.instagram.com/pioneersupply/"
+    }
+   ]
+  },
+  "Announcements": {
+   "id": "tMa76PWLK",
+   "fields": [
+    {
+     "id": "KCoY5xbeJ",
+     "name": "Text",
+     "type": "string"
+    },
+    {
+     "id": "Hy9bKbcA_",
+     "name": "Slug",
+     "type": "slug"
+    },
+    {
+     "id": "S3AMknVfR",
+     "name": "Link",
+     "type": "link"
+    },
+    {
+     "id": "jNDuUaKp1",
+     "name": "Link label",
+     "type": "string"
+    },
+    {
+     "id": "fkc7GaKOB",
+     "name": "Starts",
+     "type": "date"
+    },
+    {
+     "id": "XH19ZyFp4",
+     "name": "Ends",
+     "type": "date"
+    },
+    {
+     "id": "S4Y2yjmia",
+     "name": "Active",
+     "type": "boolean"
+    }
+   ],
+   "items": [
+    {
+     "slug": "christmas-2026",
+     "_id": "rXj2AsBud",
+     "Text": "Christmas shopping is on. Carhartt, Ariat and boutique gifts on the floor, open Saturdays 10 to 2.",
+     "Slug": "christmas-2026",
+     "Link": "/visit",
+     "Link label": "Hours",
+     "Starts": "2026-12-01T00:00:00.000Z",
+     "Ends": "2026-12-24T00:00:00.000Z",
+     "Active": true
+    }
+   ]
+  },
+  "Yard Lines": {
+   "id": "LI5kqDCmV",
+   "fields": [
+    {
+     "id": "xVVlwlGnk",
+     "name": "Name",
+     "type": "string"
+    },
+    {
+     "id": "RfiGgcWLK",
+     "name": "Slug",
+     "type": "slug"
+    },
+    {
+     "id": "EwwRejlkC",
+     "name": "Short line",
+     "type": "string"
+    },
+    {
+     "id": "qynjELD2B",
+     "name": "Answer first",
+     "type": "string"
+    },
+    {
+     "id": "pN_yzthAA",
+     "name": "Photo",
+     "type": "image"
+    },
+    {
+     "id": "m8fD4JLR3",
+     "name": "Body",
+     "type": "richtext"
+    },
+    {
+     "id": "XhRUoAZdE",
+     "name": "What we carry",
+     "type": "string"
+    },
+    {
+     "id": "N7TpUgrv2",
+     "name": "Brands",
+     "type": "multicollectionreference",
+     "collection": "Brands"
+    },
+    {
+     "id": "Fa3PDJT3v",
+     "name": "SEO title",
+     "type": "string"
+    },
+    {
+     "id": "LwSzHgPh4",
+     "name": "SEO description",
+     "type": "string"
+    },
+    {
+     "id": "kiV5vTAqY",
+     "name": "Order",
+     "type": "number"
+    }
+   ],
+   "items": [
+    {
+     "slug": "feed",
+     "_id": "EHzssL00I",
+     "Name": "Feed and farm supplies",
+     "Slug": "feed",
+     "Short line": "Horse feed, bird seed and farm and animal supplies.",
+     "Answer first": "Pioneer Supply sells horse feed, bird seed and farm and animal supplies at 970 Brown Ave in Waynesville. If what you feed is not on the floor, it can go on the Friday order and land in a few days.",
+     "Photo": {
+      "src": "https://framerusercontent.com/images/jHhpB2cy7j5D4nFu2l565ktcM.jpg",
+      "alt": "Pallets of feed, seed and supplies in the Pioneer Supply warehouse"
+     },
+     "Body": "<p>The feed side of the store keeps Haywood County horses, backyard birds and farm animals fed.</p><h3>Special orders</h3><p>We order every Friday. If we do not have your feed on the shelf, ask and it will be in within a few days.</p>",
+     "What we carry": "Horse feed · Bird seed · Farm and animal supplies · Pet supplies",
+     "Brands": [],
+     "SEO title": "Horse Feed, Bird Seed and Farm Supplies, Waynesville NC | Pioneer Supply",
+     "SEO description": "Horse feed, bird seed and farm and animal supplies in Waynesville. Special orders go out every Friday.",
+     "Order": 7
+    },
+    {
+     "slug": "lime-and-fertilizer",
+     "_id": "bdDVquPdO",
+     "Name": "Lime and fertilizer",
+     "Slug": "lime-and-fertilizer",
+     "Short line": "Pelletized lime, starter and lawn fertilizer.",
+     "Answer first": "Pioneer Supply carries pelletized lime, starter fertilizer and lawn fertilizer for Haywood County lawns, pastures and job sites. Mountain soil runs acidic, so most new seedings here need lime. Get a soil test, bring the numbers, and we will match the bags.",
+     "Photo": {
+      "src": "https://framerusercontent.com/images/Ja19pAmFuwMGXv9RIFOwiu3Iwg.jpg",
+      "alt": "Bags of lime and fertilizer on warehouse racks at Pioneer Supply"
+     },
+     "Body": "<p>Seed that goes down on sour dirt struggles. Lime fixes the pH and fertilizer feeds the seedling.</p><h3>Test first</h3><p>The NC Department of Agriculture runs soil tests for homeowners and farmers. The report tells you how much lime to spread. Bring it in.</p>",
+     "What we carry": "Pelletized lime · Starter fertilizer · Lawn fertilizer · Pasture fertilizer",
+     "Brands": [],
+     "SEO title": "Lime and Fertilizer in Waynesville, NC | Pioneer Supply",
+     "SEO description": "Pelletized lime and lawn, starter and pasture fertilizer in Waynesville. Bring your soil test and we will match the bags.",
+     "Order": 6
+    },
+    {
+     "slug": "septic-supplies",
+     "_id": "Wwz6MN7Zz",
+     "Name": "Septic supplies",
+     "Slug": "septic-supplies",
+     "Short line": "Infiltrator chambers and the parts to set them.",
+     "Answer first": "Pioneer Supply stocks Infiltrator septic chambers and septic parts for installers and homeowners in Haywood County at 970 Brown Ave.",
+     "Photo": {
+      "src": "https://framerusercontent.com/images/eYV7rf5d8WliqZrSGSV2mItlmJQ.jpg",
+      "alt": "Septic system parts stacked at Pioneer Supply, Waynesville NC"
+     },
+     "Body": "<p>New homes up a mountain road almost always mean a septic system. Installers across the county pick up Infiltrator chambers here.</p><h3>Bring the plan</h3><p>Your permit from the county health department spells out the system. Bring it in or call it ahead and we will pull what it calls for.</p>",
+     "What we carry": "Infiltrator chambers · Septic fittings and parts",
+     "Brands": [
+      "infiltrator"
+     ],
+     "SEO title": "Infiltrator Septic Chambers in Waynesville, NC | Pioneer Supply",
+     "SEO description": "Infiltrator septic chambers and parts for Haywood County installers at 970 Brown Ave.",
+     "Order": 5
+    },
+    {
+     "slug": "culvert-and-drainage-pipe",
+     "_id": "KXCMPLOHh",
+     "Name": "Culvert and drainage pipe",
+     "Slug": "culvert-and-drainage-pipe",
+     "Short line": "Lane metal and plastic culvert, corrugated and flex pipe, PVC and fittings.",
+     "Answer first": "Pioneer Supply sells Lane metal and plastic culvert pipe, corrugated and flex drainage pipe, PVC and fittings out of the yard at 970 Brown Ave in Waynesville. Driveway culverts are the most common call. Bring the length and the size you need, or ask what fits your ditch, and we will load it.",
+     "Photo": {
+      "src": "https://framerusercontent.com/images/vFScydVH7o225oukQN7lgCufLnc.jpg",
+      "alt": "Stacks of black HDPE culvert and drainage pipe in the Pioneer Supply yard"
+     },
+     "Body": "<p>The stacks of black pipe out front are Lane HDPE. Driveway culverts, ditch crossings and drainage runs for contractors and homeowners all over Haywood County leave on flatbeds from this yard.</p><h3>Sizing a driveway culvert</h3><p>Size depends on how much water the ditch carries and who maintains the road. If your driveway meets a state road, NCDOT sets the rules and issues the permit, so check with them first. Then bring the size and length to us.</p><h3>Drainage</h3><p>Corrugated and flex pipe for French drains and downspouts, PVC for the rest, and the fittings to tie it together.</p>",
+     "What we carry": "Lane metal culvert pipe · Lane plastic culvert and drainage pipe · Corrugated drainage pipe · Flex pipe · PVC pipe and fittings",
+     "Brands": [
+      "lane"
+     ],
+     "SEO title": "Culvert Pipe and Drainage Pipe in Waynesville, NC | Pioneer Supply",
+     "SEO description": "Lane metal and plastic culvert, corrugated and flex drainage pipe, PVC and fittings in stock in Waynesville. Driveway culverts loaded while you wait.",
+     "Order": 4
+    },
+    {
+     "slug": "hydroseeding",
+     "_id": "qWWuD7XW3",
+     "Name": "Hydroseeding",
+     "Slug": "hydroseeding",
+     "Short line": "Bowie hydroseeders, mulch, tackifier and seed for the tank.",
+     "Answer first": "Pioneer Supply is a hydroseeding supply house in Waynesville, NC. We carry Bowie hydroseeders plus the mulch, tackifier, seed and fertilizer that go in the tank. The business started in 1979 with a hydroseeder, so the people at the counter know the machine and the mix.",
+     "Photo": {
+      "src": "https://framerusercontent.com/images/TeHSk9koEHEvCDhFK3qbeoSLc.jpg",
+      "alt": "A freshly hydroseeded slope in Haywood County"
+     },
+     "Body": "<p>Pioneer started in 1979 with grass seed and a hydroseeder. Hydroseeding contractors across Western North Carolina still load up here.</p><h3>What goes in the tank</h3><p>Seed, fiber mulch, tackifier and fertilizer, matched to the slope and the season. Tell us the square footage and the site and we will help you build the load.</p><h3>Machines</h3><p>Pioneer is a Bowie dealer. Ask at the counter about units and parts.</p>",
+     "What we carry": "Bowie hydroseeders · Hydroseeding mulch · Tackifier · Seed and fertilizer for the tank",
+     "Brands": [
+      "bowie"
+     ],
+     "SEO title": "Hydroseeding Supplies and Bowie Hydroseeders, NC | Pioneer Supply",
+     "SEO description": "Bowie hydroseeders, hydroseed mulch, tackifier and seed in Waynesville, NC. Hydroseeding since 1979. Call (828) 452-1197.",
+     "Order": 3
+    },
+    {
+     "slug": "erosion-control",
+     "_id": "bqdmDsE_K",
+     "Name": "Erosion control",
+     "Slug": "erosion-control",
+     "Short line": "Silt fence, blankets, wattles and stakes for the trade.",
+     "Answer first": "Pioneer Supply stocks erosion control for contractors and landowners in Western North Carolina: silt fence, straw and coconut erosion blankets, wattles, stakes and the seed that goes under them. Pull around back at 970 Brown Ave. Silt fence for the 2016 Asheville airport runway project came from this yard.",
+     "Photo": {
+      "src": "https://framerusercontent.com/images/O60rqjAa0Ayff39oov2EBmy8nMw.jpg",
+      "alt": "Rolls of straw erosion control blanket being loaded with a tractor at Pioneer Supply"
+     },
+     "Body": "<p>Mountain dirt moves. Every grading job, driveway cut and new septic field in Haywood County needs something holding the slope until the grass does.</p><h3>Proof on the record</h3><p>When Asheville Regional Airport rebuilt its runway in 2016, the contractor’s silt fence and erosion control came from Pioneer Seed and Supply in Waynesville. Stormwater Solutions covered the job in July 2017.</p><h3>For contractors</h3><p>Call ahead with your list and it will be staged for pickup. Ask about a contractor account and delivery on the Pro Desk.</p>",
+     "What we carry": "Silt fence · Straw erosion blankets · Coconut blankets · Wattles · Stakes and staples · Slope seed mixes",
+     "Brands": [],
+     "SEO title": "Silt Fence and Erosion Control Supplies, Waynesville NC | Pioneer Supply",
+     "SEO description": "Silt fence, erosion blankets, wattles and stakes in stock in Waynesville. Supplier on the 2016 Asheville airport runway job.",
+     "Order": 2
+    },
+    {
+     "slug": "pasture-and-food-plot-seed",
+     "_id": "YFOmDMgi2",
+     "Name": "Pasture and food plot seed",
+     "Slug": "pasture-and-food-plot-seed",
+     "Short line": "Pasture, horse and wildlife mixes for the back forty.",
+     "Answer first": "Pioneer Supply carries pasture, hay and food plot seed for Haywood County farms and hunting land. Tell us your acreage, what’s grazing it or what you are hunting, and we will put together the seed, lime and fertilizer to go with it.",
+     "Photo": {
+      "src": "https://framerusercontent.com/images/nrqAkRaUcama1poJmOFWlsW2JWU.jpg",
+      "alt": "Bagged pasture and food plot seed on pallets inside the Pioneer Supply warehouse"
+     },
+     "Body": "<p>Pasture and plot seed is a different job from a front lawn. You are planting for a horse, a cow or a deer, on ground that may not have been limed in years.</p><h3>Start with the soil</h3><p>Most mountain ground runs acidic. A soil test through NC Department of Agriculture tells you how much lime it needs, and we stock the lime to match.</p><h3>Big orders</h3><p>For acreage, call ahead with the size and we will have it pulled and ready. Anything not on the floor goes on the Friday order.</p>",
+     "What we carry": "Pasture and hay mixes · Horse pasture blends · Wildlife and food plot seed · Lime and fertilizer to match",
+     "Brands": [],
+     "SEO title": "Pasture and Food Plot Seed in Haywood County | Pioneer Supply",
+     "SEO description": "Pasture, horse and food plot seed for Haywood County farms and hunting land. Lime and fertilizer to match. 970 Brown Ave, Waynesville.",
+     "Order": 1
+    },
+    {
+     "slug": "grass-seed",
+     "_id": "qlo8rvrNt",
+     "Name": "Grass seed",
+     "Slug": "grass-seed",
+     "Short line": "Lawn, slope and shade mixes that take at mountain elevation.",
+     "Answer first": "Pioneer Supply sells grass seed by the pound, the bag and the pallet at 970 Brown Ave in Waynesville. Fescue blends for lawns, mixes for slopes and shade, and the seed hydroseeding contractors run every day. Jr will tell you what grows on your dirt.",
+     "Photo": {
+      "src": "https://framerusercontent.com/images/6ld4cPtFp8dBC3RIlgPgpKsvQw0.jpg",
+      "alt": "Pallets of grass seed and straw in the Pioneer Supply warehouse, Waynesville NC"
+     },
+     "Body": "<p>Grass seed is where this store started. In 1979 Jr and Pam Frisbee sold seed by the scoop out of a hydroseeder business, and the seed counter still runs the same way: tell us where it’s going and we’ll tell you what to plant.</p><h3>What to plant up here</h3><p>Most mountain lawns in Haywood County run on tall fescue blends, sown in late summer into early fall when the soil is warm and the nights cool off. Spring works too if you can keep it watered. Shady yards and steep banks need a different mix, and that is a conversation worth having at the counter before you buy.</p><h3>How much to buy</h3><p>Use the seed calculator for a starting number, then bring it to Jr. He will tell you if your mix, your slope or your soil changes the math.</p>",
+     "What we carry": "Tall fescue blends · Lawn mixes · Shade mixes · Slope and erosion mixes · Contractor bags and pallets · Straw for cover",
+     "Brands": [],
+     "SEO title": "Grass Seed in Waynesville, NC | Pioneer Supply",
+     "SEO description": "Fescue and mountain grass seed by the pound, bag or pallet at 970 Brown Ave, Waynesville. Ask Jr what grows on your dirt. Call (828) 452-1197.",
+     "Order": 0
+    }
+   ]
+  },
+  "Awards and Press": {
+   "id": "V1SyPplg0",
+   "fields": [
+    {
+     "id": "CCtXksIHZ",
+     "name": "Title",
+     "type": "string"
+    },
+    {
+     "id": "QCaqyxIXB",
+     "name": "Slug",
+     "type": "slug"
+    },
+    {
+     "id": "Modv79ztY",
+     "name": "Year",
+     "type": "number"
+    },
+    {
+     "id": "DT5W0tprb",
+     "name": "Rank",
+     "type": "string"
+    },
+    {
+     "id": "Z0xue_NUq",
+     "name": "Category",
+     "type": "string"
+    },
+    {
+     "id": "Z0uJuIzMe",
+     "name": "Credit line",
+     "type": "string"
+    },
+    {
+     "id": "rwa8kOSs9",
+     "name": "Kind",
+     "type": "string"
+    },
+    {
+     "id": "IW9SuOM_t",
+     "name": "Badge",
+     "type": "image"
+    }
+   ],
+   "items": [
+    {
+     "slug": "2026-men-s-apparel-0",
+     "_id": "TGcP61Xra",
+     "Title": "No. 1 Men’s Apparel, 2026",
+     "Slug": "2026-men-s-apparel-0",
+     "Year": 2026,
+     "Rank": "No. 1",
+     "Category": "Men’s Apparel",
+     "Credit line": "Best of Haywood 2026, The Mountaineer magazine, page 40",
+     "Kind": "Award",
+     "Badge": {
+      "src": "https://framerusercontent.com/images/U3msWiX6lfJVQ8aJLd5en8xzcjs.png",
+      "alt": "Best of Haywood 2026 award"
+     }
+    },
+    {
+     "slug": "2026-women-s-apparel-1",
+     "_id": "UPfJ8cnKk",
+     "Title": "No. 2 Women’s Apparel, 2026",
+     "Slug": "2026-women-s-apparel-1",
+     "Year": 2026,
+     "Rank": "No. 2",
+     "Category": "Women’s Apparel",
+     "Credit line": "Best of Haywood 2026, The Mountaineer magazine, page 40",
+     "Kind": "Award",
+     "Badge": {
+      "src": "https://framerusercontent.com/images/U3msWiX6lfJVQ8aJLd5en8xzcjs.png",
+      "alt": "Best of Haywood 2026 award"
+     }
+    },
+    {
+     "slug": "2026-boutique-2",
+     "_id": "GTdN12gK6",
+     "Title": "No. 3 Boutique, 2026",
+     "Slug": "2026-boutique-2",
+     "Year": 2026,
+     "Rank": "No. 3",
+     "Category": "Boutique",
+     "Credit line": "Best of Haywood 2026, The Mountaineer magazine, page 40",
+     "Kind": "Award",
+     "Badge": {
+      "src": "https://framerusercontent.com/images/U3msWiX6lfJVQ8aJLd5en8xzcjs.png",
+      "alt": "Best of Haywood 2026 award"
+     }
+    },
+    {
+     "slug": "2025-men-s-apparel-3",
+     "_id": "ZIb3DTzcR",
+     "Title": "No. 1 Men’s Apparel, 2025",
+     "Slug": "2025-men-s-apparel-3",
+     "Year": 2025,
+     "Rank": "No. 1",
+     "Category": "Men’s Apparel",
+     "Credit line": "Best of Haywood 2025 winners, The Mountaineer",
+     "Kind": "Award",
+     "Badge": null
+    },
+    {
+     "slug": "2025-women-s-apparel-4",
+     "_id": "Ydxdr8ujC",
+     "Title": "No. 2 Women’s Apparel, 2025",
+     "Slug": "2025-women-s-apparel-4",
+     "Year": 2025,
+     "Rank": "No. 2",
+     "Category": "Women’s Apparel",
+     "Credit line": "Best of Haywood 2025 winners, The Mountaineer",
+     "Kind": "Award",
+     "Badge": null
+    },
+    {
+     "slug": "2025-boutique-5",
+     "_id": "E3ZaZGfMn",
+     "Title": "No. 2 Boutique, 2025",
+     "Slug": "2025-boutique-5",
+     "Year": 2025,
+     "Rank": "No. 2",
+     "Category": "Boutique",
+     "Credit line": "Best of Haywood 2025 winners, The Mountaineer",
+     "Kind": "Award",
+     "Badge": null
+    },
+    {
+     "slug": "2025-farm-supply-and-feed-6",
+     "_id": "QuI1N5lPO",
+     "Title": "No. 2 Farm Supply and Feed, 2025",
+     "Slug": "2025-farm-supply-and-feed-6",
+     "Year": 2025,
+     "Rank": "No. 2",
+     "Category": "Farm Supply and Feed",
+     "Credit line": "Best of Haywood 2025 winners, The Mountaineer",
+     "Kind": "Award",
+     "Badge": null
+    },
+    {
+     "slug": "2025-shoe-store-7",
+     "_id": "B7x1EjpJi",
+     "Title": "No. 3 Shoe Store, 2025",
+     "Slug": "2025-shoe-store-7",
+     "Year": 2025,
+     "Rank": "No. 3",
+     "Category": "Shoe Store",
+     "Credit line": "Best of Haywood 2025 winners, The Mountaineer",
+     "Kind": "Award",
+     "Badge": null
+    },
+    {
+     "slug": "2023-boutique-8",
+     "_id": "UyAOHk5Lx",
+     "Title": "No. 1 Boutique, 2023",
+     "Slug": "2023-boutique-8",
+     "Year": 2023,
+     "Rank": "No. 1",
+     "Category": "Boutique",
+     "Credit line": "Best of Haywood 2023 badge, The Mountaineer",
+     "Kind": "Award",
+     "Badge": {
+      "src": "https://framerusercontent.com/images/vhMULfCIaAAVStKDj25WmXG14h4.png",
+      "alt": "Best of Haywood 2023 award"
+     }
+    },
+    {
+     "slug": "2023-men-s-apparel-9",
+     "_id": "OvNaZiCsJ",
+     "Title": "No. 1 Men’s Apparel, 2023",
+     "Slug": "2023-men-s-apparel-9",
+     "Year": 2023,
+     "Rank": "No. 1",
+     "Category": "Men’s Apparel",
+     "Credit line": "Best of Haywood 2023 badge, The Mountaineer",
+     "Kind": "Award",
+     "Badge": {
+      "src": "https://framerusercontent.com/images/vhMULfCIaAAVStKDj25WmXG14h4.png",
+      "alt": "Best of Haywood 2023 award"
+     }
+    },
+    {
+     "slug": "press-stormwater-2017",
+     "_id": "h8kaadKyG",
+     "Title": "Silt fence supplier, Asheville Regional Airport runway",
+     "Slug": "press-stormwater-2017",
+     "Year": 2017,
+     "Rank": "Press",
+     "Category": "Erosion control for the 2016 runway project",
+     "Credit line": "Stormwater Solutions, July 10, 2017",
+     "Kind": "Press",
+     "Badge": null
+    }
+   ]
+  }
+ },
+ "images": [
+  "https://framerusercontent.com/images/1fXxkBPiWeSa243LH6jdF5Uq9I.jpg",
+  "https://framerusercontent.com/images/2vULwQMAWbxGieBKYwSkFTaVqs.jpg",
+  "https://framerusercontent.com/images/36ECUBl0zsLi30MOZU7jRjRQR0.svg",
+  "https://framerusercontent.com/images/3Bzs5IZR14S5sS6SEZdrfOcgUYc.jpg",
+  "https://framerusercontent.com/images/474Hn63BW57bAZIGa7ale1T5A.jpg",
+  "https://framerusercontent.com/images/6ld4cPtFp8dBC3RIlgPgpKsvQw0.jpg",
+  "https://framerusercontent.com/images/75XGARAoUcuXUBI91tteV47GYp8.jpg",
+  "https://framerusercontent.com/images/7tFU3j6RlC4K0gzBTNAHtNJQU.jpg",
+  "https://framerusercontent.com/images/Cn5UejsCzPBj09k8TZDO6bEl1I.png",
+  "https://framerusercontent.com/images/Ja19pAmFuwMGXv9RIFOwiu3Iwg.jpg",
+  "https://framerusercontent.com/images/JlA9YwTkwuqxdQ6zYElLlSMK28.jpg",
+  "https://framerusercontent.com/images/Jm3hptULZEjJpeVL9Hw4WBc.png",
+  "https://framerusercontent.com/images/JzAGSUp4cXzGccmgCfGRpp4TBtk.jpg",
+  "https://framerusercontent.com/images/Khvrm9gbMSKcg95VypAKvfB57k.jpg",
+  "https://framerusercontent.com/images/O60rqjAa0Ayff39oov2EBmy8nMw.jpg",
+  "https://framerusercontent.com/images/OE0OWcZDtNEMfACGPdqzOWP1DQ.jpg",
+  "https://framerusercontent.com/images/PmP5XjRdLlAKixsSJwY35he5s.jpg",
+  "https://framerusercontent.com/images/QoG2jR4OVpYcRVoJIUEzQUB1mjc.jpg",
+  "https://framerusercontent.com/images/RS2Be1MZWETYJ2iwAhdPIZFWsg.webp",
+  "https://framerusercontent.com/images/RTdRCFYHKw0iCDlAeCBa9kqBwcs.jpg",
+  "https://framerusercontent.com/images/RwPpV8oFUo6YU4EYdpkYZdjuzw.jpg",
+  "https://framerusercontent.com/images/T1DzWhdtV78UMhgXVKMOtqj5us.png",
+  "https://framerusercontent.com/images/TeHSk9koEHEvCDhFK3qbeoSLc.jpg",
+  "https://framerusercontent.com/images/U3msWiX6lfJVQ8aJLd5en8xzcjs.png",
+  "https://framerusercontent.com/images/VkUNo5N0GEeNfZEa0Ixqha76M.jpg",
+  "https://framerusercontent.com/images/ZSwrW8e17PTCyLa3qdDUuCZVLo.jpg",
+  "https://framerusercontent.com/images/a25UP0wiZkBNWEqiXALoWj1gxqA.jpg",
+  "https://framerusercontent.com/images/dSqGju7TRsmx3KxyaGdfkZtKnY.png",
+  "https://framerusercontent.com/images/eYV7rf5d8WliqZrSGSV2mItlmJQ.jpg",
+  "https://framerusercontent.com/images/gQZzuN226IkESGY5IkhTFse3WHA.png",
+  "https://framerusercontent.com/images/hWD3Hj4Ef5LOLiuxVGVFhURw.jpg",
+  "https://framerusercontent.com/images/iDKvVrgL9G3tBnimwcSrKP7uE.jpg",
+  "https://framerusercontent.com/images/jHhpB2cy7j5D4nFu2l565ktcM.jpg",
+  "https://framerusercontent.com/images/kBB5Z16TOPKWQ7FC8mUy4S2YWk.jpg",
+  "https://framerusercontent.com/images/mEiaTJ24A8mrQIcxK0DNuE9Xhvs.jpg",
+  "https://framerusercontent.com/images/nrqAkRaUcama1poJmOFWlsW2JWU.jpg",
+  "https://framerusercontent.com/images/ojMa8Ya78LO3U29se146HtFGD2s.jpg",
+  "https://framerusercontent.com/images/pfmPwzuSkgIzRYgQ9Cr53a4xArk.jpg",
+  "https://framerusercontent.com/images/qp6n9U8hbCu08ZvcnjwHPXxULoY.jpg",
+  "https://framerusercontent.com/images/tXRN5aDaDMFSdw4SaVqbtvWVf4.svg",
+  "https://framerusercontent.com/images/vFScydVH7o225oukQN7lgCufLnc.jpg",
+  "https://framerusercontent.com/images/vhMULfCIaAAVStKDj25WmXG14h4.png",
+  "https://framerusercontent.com/images/x3BB1kVRFF2XAoCXCQk27uZZzdc.jpg",
+  "https://framerusercontent.com/images/znuPG5etZ4E3oihZLqtlemnur0.jpg"
+ ]
+}
