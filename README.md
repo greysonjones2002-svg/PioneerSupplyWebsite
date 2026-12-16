@@ -1,3 +1,5 @@
+> **Moved.** This site now lives in Base44, synced to the private repo `greysonjones2002-svg/pioneer-supply-base44`. Everything here was copied there under `legacy/framer/`. This repo is kept only as the Framer record.
+
 # Pioneer Supply website
 
 Source of truth for the Pioneer Supply (Waynesville, NC) website built by Krastor.
